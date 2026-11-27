@@ -1,0 +1,4482 @@
+[
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": -2.220446049250313e-15
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.5,
+  "gain": 2.234762275502417
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": 4.440892098500626e-16
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.8,
+  "gain": 0.8939049102009666
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": 8.881784197001252e-16
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 1.25,
+  "gain": -1.1173811377512086
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": -0.149603305131091
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 2.0,
+  "gain": -4.694650193638299
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": -2.220446049250313e-15
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.5,
+  "gain": 2.1030089764002304
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": 4.440892098500626e-16
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.8,
+  "gain": 0.8412035905600921
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": 8.881784197001252e-16
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 1.25,
+  "gain": -1.0515044882001154
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": -0.5024003400700634
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": -2.6645352591003757e-15
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 2.0,
+  "gain": -4.206017952800461
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": -2.8077291882214492
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": -0.5024003400700634
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": -1.5694012745566113
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.8,
+  "gain": 0.6729013396497407
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 1.25,
+  "gain": -0.8411266745621759
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": -0.750152803183485
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": -8.881784197001252e-16
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 2.0,
+  "gain": -3.3645066982487046
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": -0.750152803183485
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": -3.9968028886505635e-15
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.5,
+  "gain": 1.451541176599004
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": -3.1086244689504383e-15
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.8,
+  "gain": 0.5806164706396015
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": 1.7763568394002505e-15
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 1.25,
+  "gain": -0.7257705882995023
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": 8.881784197001252e-16
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 2.0,
+  "gain": -2.903082353198008
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": -3.552713678800501e-15
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.5,
+  "gain": -0.1708199442816632
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": -3.552713678800501e-15
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.8,
+  "gain": -0.06832797771266524
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": 1.7763568394002505e-15
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 1.25,
+  "gain": 0.08540997214083157
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": -1.7763568394002505e-15
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 2.0,
+  "gain": 0.3416398885633264
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": -0.1899665157550423
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.5,
+  "gain": -0.7658179452928979
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.8,
+  "gain": -0.2042181187447727
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 1.25,
+  "gain": 0.255272648430966
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": -0.17571683266259086
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 2.0,
+  "gain": 0.7658179452928979
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": -0.38314062740888843
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.5,
+  "gain": -1.6471370037555297
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.8,
+  "gain": -0.4392365343348079
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": -0.021069806510006117
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 1.25,
+  "gain": 0.41178425093888205
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": -0.4185439803101012
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 2.0,
+  "gain": 1.09809133583702
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": -0.42349753335886664
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": -1.6893053445922992
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": -0.15678718998593366
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.5,
+  "gain": -1.1375517040645915
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": -0.02106980650999901
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.8,
+  "gain": -0.3981430964226067
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": 8.881784197001252e-15
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 1.25,
+  "gain": 0.42658188902422167
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": -0.36568334841761896
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 2.0,
+  "gain": 0.5687758520322957
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": -1.2363578734706238
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": 3.1086244689504383e-15
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.8,
+  "gain": 0.8707705182705499
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": 2.6645352591003757e-15
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 1.25,
+  "gain": -1.0884631478381879
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": 4.440892098500626e-15
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 2.0,
+  "gain": -4.353852591352751
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": -3.1198249171518713
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": -1.0439625461201558
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": -0.9547283643917024
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": 6.217248937900877e-15
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.8,
+  "gain": 0.4615047080949841
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": 2.6645352591003757e-15
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 1.25,
+  "gain": -0.5768808851187304
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": -0.3173111014437433
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 2.0,
+  "gain": -2.698325633416496
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": -1.064173736584375
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": -0.07923207919439079
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": -0.07923207919439079
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": 5.329070518200751e-15
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 1.25,
+  "gain": -1.5684283758627036
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": -5.329070518200751e-15
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 2.0,
+  "gain": -6.2737135034508125
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": -3.7721082599124394
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": -3.7721082599124394
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.5,
+  "gain": 5.970232615442839
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": -3.699589285519693
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": 1.7763568394002505e-15
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.8,
+  "gain": 2.3880930461771346
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 1.25,
+  "gain": -2.9851163077214196
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 2.0,
+  "gain": -11.940465230885678
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.5,
+  "gain": -0.6382011699869822
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.8,
+  "gain": -0.25528046799479287
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": -3.552713678800501e-15
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 1.25,
+  "gain": 0.3191005849934916
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": -0.2063235781277335
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 2.0,
+  "gain": 1.0443291872514255
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": 2.220446049250313e-15
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.5,
+  "gain": -0.15476309638009164
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": 6.661338147750939e-15
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.8,
+  "gain": -0.06190523855203661
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": 5.773159728050814e-15
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 1.25,
+  "gain": 0.07738154819004583
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": -4.884981308350689e-15
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 2.0,
+  "gain": 0.3095261927601833
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": -0.037093096889761035
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.5,
+  "gain": -0.2089389458569912
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": -0.03709309688975615
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.8,
+  "gain": -0.08357557834279644
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": -1.4432899320127035e-15
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 1.25,
+  "gain": 0.034823157642831865
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": -5.662137425588298e-15
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 2.0,
+  "gain": 0.13929263057132746
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": 3.552713678800501e-15
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.5,
+  "gain": -0.19177959849222212
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.8,
+  "gain": -0.0767118393968888
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": 3.552713678800501e-15
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 1.25,
+  "gain": 0.09588979924611102
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": 3.552713678800501e-15
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 2.0,
+  "gain": 0.38355919698444424
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": -0.2839260458388395
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": 4.440892098500626e-16
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.8,
+  "gain": 0.20549386935908887
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": -6.661338147750939e-16
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 1.25,
+  "gain": -0.2568673366988612
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": -2.6645352591003757e-15
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 2.0,
+  "gain": -1.0274693467954448
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": -0.47769593136238786
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": -0.7768765466968262
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": 3.1086244689504383e-15
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.8,
+  "gain": 0.564935255697367
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": -4.440892098500626e-16
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 1.25,
+  "gain": -0.7061690696217089
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": -1.7763568394002505e-15
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 2.0,
+  "gain": -2.8246762784868356
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": -1.1828736470233423
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": 2.6645352591003757e-15
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.8,
+  "gain": 0.7405417413436792
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 1.25,
+  "gain": -0.9256771766795993
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 2.0,
+  "gain": -3.702708706718397
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": -0.6073117857867913
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": -0.5917457651167282
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": -7.549516567451064e-15
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.8,
+  "gain": 0.35676273915641543
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": -8.43769498715119e-15
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 1.25,
+  "gain": -0.4459534239455194
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": -4.884981308350689e-15
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 2.0,
+  "gain": -1.7838136957820772
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": 3.552713678800501e-15
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.5,
+  "gain": -0.09748729518099357
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": 7.105427357601002e-15
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.8,
+  "gain": -0.03899491807239741
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": 1.2434497875801753e-14
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 1.25,
+  "gain": 0.04874364759049679
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": 7.327471962526033e-15
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 2.0,
+  "gain": 0.19497459036198714
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": -0.5164245408940786
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.5,
+  "gain": -2.575291357214271
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": -3.552713678800501e-15
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.8,
+  "gain": -0.809377283695913
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": -0.0787989051787541
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 1.25,
+  "gain": 0.9197469132908136
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": -0.36272495101759716
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 2.0,
+  "gain": 3.3110888878469202
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": -5.329070518200751e-15
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.5,
+  "gain": -1.875579185177478
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.8,
+  "gain": -0.7502316740709909
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": 1.0658141036401503e-14
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 1.25,
+  "gain": 0.9377895925887376
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": -0.966312473747541
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 2.0,
+  "gain": 2.625810859248469
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": -5.329070518200751e-15
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.5,
+  "gain": -2.734371501844426
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": -3.552713678800501e-15
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.8,
+  "gain": -1.0937486007377695
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": -5.329070518200751e-15
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 1.25,
+  "gain": 1.3671857509222152
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": -0.7135451782259974
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": -2.1192784717164526
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 2.0,
+  "gain": 0.6835928754611066
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": -0.7135451782259974
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": -1.9657509222897067
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": -0.41920809178526497
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": 3.3306690738754696e-15
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.8,
+  "gain": 0.2963820780534083
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": 1.3322676295501878e-15
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 1.25,
+  "gain": -0.37047759756676024
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": -0.022406382107538203
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": -2.220446049250313e-15
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 2.0,
+  "gain": -1.4819103902670414
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": -0.022406382107538203
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": 1.7763568394002505e-15
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.5,
+  "gain": 3.4251566489605394
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": -1.638878998169
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": 1.7763568394002505e-15
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.8,
+  "gain": 1.3700626595842156
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": -8.881784197001252e-16
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 1.25,
+  "gain": -1.71257832448027
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": 4.440892098500626e-15
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 2.0,
+  "gain": -6.850313297921079
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": -1.1044099604783142
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": -1.0719144242684844
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": -3.1086244689504383e-15
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.8,
+  "gain": 0.6647557389553396
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": 8.881784197001252e-15
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 1.25,
+  "gain": -0.8309446736941748
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": 8.881784197001252e-16
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 2.0,
+  "gain": -3.3237786947766983
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": -1.9886523977240333
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": -0.8575464067066108
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": -0.8575464067066108
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 1.25,
+  "gain": -1.414010293482555
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": -7.105427357601002e-15
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 2.0,
+  "gain": -5.65604117393022
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": -4.992201462726098
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": -2.4140561828990377
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": -0.019023828790000863
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.5,
+  "gain": -0.3448500377647607
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": -0.01902382879001152
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.8,
+  "gain": -0.13794001510590426
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": -3.552713678800501e-15
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 1.25,
+  "gain": 0.14368751573531702
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 2.0,
+  "gain": 0.5747500629412678
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": -0.09391770501624563
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.5,
+  "gain": -0.9342651409127151
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": -0.019023828790004416
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.8,
+  "gain": -0.31142171363757143
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 1.25,
+  "gain": 0.31142171363757165
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": -3.552713678800501e-15
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 2.0,
+  "gain": 1.2456868545502868
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": 1.8041124150158794e-15
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.5,
+  "gain": -0.08208114336458823
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": -2.1094237467877974e-15
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.8,
+  "gain": -0.032832457345835286
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": -0.019225753483240737
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": -0.019225753483240737
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": 1.2212453270876722e-15
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.5,
+  "gain": -0.25030949507954736
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": 4.773959005888173e-15
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.8,
+  "gain": -0.10012379803181892
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": -6.661338147750939e-16
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 1.25,
+  "gain": 0.12515474753977363
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": -0.12621723403613316
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": 3.552713678800501e-15
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.5,
+  "gain": 1.0448612819600562
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": 4.218847493575595e-15
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.8,
+  "gain": 0.41794451278402245
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": 5.329070518200751e-15
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 1.25,
+  "gain": -0.5224306409800281
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": 7.105427357601002e-15
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 2.0,
+  "gain": -2.0897225639201125
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": -0.8963556432674977
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": 1.1102230246251565e-15
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.8,
+  "gain": 0.4899546531873835
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": 1.7763568394002505e-15
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 1.25,
+  "gain": -0.6124433164842298
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": 7.993605777301127e-15
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 2.0,
+  "gain": -2.4497732659369182
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": -0.07340149636737436
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": -0.07340149636737436
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": 1.7763568394002505e-15
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 1.25,
+  "gain": -0.23021356898794032
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": -0.1158683359926782
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 2.0,
+  "gain": -0.9208542759517613
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": -0.7809524527133107
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": -0.1158683359926782
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": -0.744446436892396
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": -1.2357490287087807
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": 1.3322676295501878e-15
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 0.8,
+  "gain": 0.6091021463806157
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": 7.105427357601002e-15
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 1.25,
+  "gain": -0.7613776829757697
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": -0.4602170908583392
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": 4.440892098500626e-16
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Pay-as-bid",
+  "factor": 2.0,
+  "gain": -3.0455107319030783
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": -0.4602170908583392
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": 7.105427357601002e-15
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.5,
+  "gain": -0.0787556146315254
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": 4.440892098500626e-15
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.8,
+  "gain": -0.03150224585261016
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": 3.552713678800501e-15
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 1.25,
+  "gain": 0.03937780731576271
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 2.0,
+  "gain": 0.1575112292630508
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": 1.021405182655144e-14
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.5,
+  "gain": -0.27347502842876675
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": 9.769962616701378e-15
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.8,
+  "gain": -0.10939001137150667
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": 8.881784197001252e-15
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 1.25,
+  "gain": 0.1367375142143834
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": -0.1378564417764261
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 2.0,
+  "gain": 0.13673751421438338
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": 6.217248937900877e-15
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.5,
+  "gain": -0.41462726165216485
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": 5.329070518200751e-15
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.8,
+  "gain": -0.16585090466086594
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": 3.9968028886505635e-15
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 1.25,
+  "gain": 0.20731363082608245
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": 1.3322676295501878e-15
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 2.0,
+  "gain": 0.8292545233043297
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.5,
+  "gain": -1.7763568394002505e-15
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.5,
+  "gain": -0.6842029596486813
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.5,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 0.8,
+  "gain": 7.993605777301127e-15
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 0.8,
+  "gain": -0.2736811838594724
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 0.8,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 1.25,
+  "gain": -0.0734014963673677
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 1.25,
+  "gain": 0.2565761098682555
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 1.25,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "TS-VCG",
+  "factor": 2.0,
+  "gain": -0.3838603144438706
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "One-sided VCG",
+  "factor": 2.0,
+  "gain": 0.6842029596486813
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "Clock (B=0)",
+  "factor": 2.0,
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "mech": "Clock (B=Wbar)",
+  "factor": 2.0,
+  "gain": 0.0
+ }
+]

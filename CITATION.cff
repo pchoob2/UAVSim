@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "UAVSim: code and data for 'Pricing Drone Access to Private Urban Airspace'"
+type: software
+authors:
+  - family-names: Seilabi
+    given-names: Sania E.
+  - family-names: Choobchian
+    given-names: Pooria
+  - family-names: Labi
+    given-names: Samuel
+repository-code: "https://github.com/pchoob2/UAVSim"
+license: MIT
+version: "1.0.0"
+date-released: "2026-11-27"
+preferred-citation:
+  type: article
+  title: "Pricing Drone Access to Private Urban Airspace: Two-Sided Truthful Mechanisms under a Subsidy Budget"
+  authors:
+    - family-names: Seilabi
+      given-names: Sania E.
+    - family-names: Choobchian
+      given-names: Pooria
+    - family-names: Labi
+      given-names: Samuel
+  journal: "Transportation Research Part B: Methodological"
+  year: 2026
+  notes: "Submitted"

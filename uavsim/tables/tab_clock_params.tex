@@ -1,0 +1,29 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Sensitivity of TS-Clock ($B=0$) to its step sizes and starting offer, varied one at a time around the tuned values (marked *); welfare as a share of first-best, with 95\% confidence half-widths, and mean number of rounds (20 instances per scenario).}
+\label{UAV tab: clock params}
+\begin{tabular}{llrrrr}
+\toprule
+ & & \multicolumn{2}{c}{Moderate} & \multicolumn{2}{c}{Congested} \\
+\cmidrule(lr){3-4}\cmidrule(l){5-6}
+Parameter & Value & Welfare & Rounds & Welfare & Rounds \\
+\midrule
+Carrier step $\delta$ (\$/min) & 0.015 & 0.50 $\pm$ 0.12 & 203 & 0.66 $\pm$ 0.11 & 169 \\
+ & 0.03* & 0.52 $\pm$ 0.13 & 122 & 0.69 $\pm$ 0.09 & 95 \\
+ & 0.06 & 0.43 $\pm$ 0.13 & 72 & 0.71 $\pm$ 0.07 & 54 \\
+\addlinespace[2pt]
+Deficit multiplier $1+\rho$ & 1 & 0.55 $\pm$ 0.12 & 127 & 0.69 $\pm$ 0.09 & 96 \\
+ & 1.02* & 0.52 $\pm$ 0.13 & 122 & 0.69 $\pm$ 0.09 & 95 \\
+ & 1.05 & 0.39 $\pm$ 0.13 & 103 & 0.66 $\pm$ 0.08 & 86 \\
+\addlinespace[2pt]
+Offer reduction $\varepsilon$ & 0.005 & 0.39 $\pm$ 0.14 & 131 & 0.70 $\pm$ 0.06 & 104 \\
+ & 0.01* & 0.52 $\pm$ 0.13 & 122 & 0.69 $\pm$ 0.09 & 95 \\
+ & 0.02 & 0.43 $\pm$ 0.12 & 110 & 0.60 $\pm$ 0.12 & 91 \\
+\addlinespace[2pt]
+Starting offer $q^0$ (quantile of prior) & 95th pct. & 0.50 $\pm$ 0.12 & 113 & 0.59 $\pm$ 0.12 & 94 \\
+ & 99th pct.* & 0.52 $\pm$ 0.13 & 122 & 0.69 $\pm$ 0.09 & 95 \\
+ & 99.9th pct. & 0.31 $\pm$ 0.12 & 130 & 0.62 $\pm$ 0.11 & 107 \\
+\bottomrule
+\end{tabular}
+\end{table}

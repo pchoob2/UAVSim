@@ -1,0 +1,31 @@
+{
+ "solver": {
+  "TS-Clock": {
+   "solves": 51982,
+   "non_optimal": 0,
+   "max_gap": 0.0
+  },
+  "TS-VCG and benchmarks": {
+   "solves": 30645,
+   "non_optimal": 0,
+   "max_gap": 2.2098658746746397e-16
+  }
+ },
+ "reproduce": {
+  "E4_misreports": {
+   "rows": 640,
+   "rows_verify": 640,
+   "max_abs_diff": 0.0
+  },
+  "E4b_misreports_extended": {
+   "rows": 344,
+   "rows_verify": 344,
+   "max_abs_diff": 0.0
+  },
+  "E7_collusion": {
+   "rows": 360,
+   "rows_verify": 360,
+   "max_abs_diff": 0.0
+  }
+ }
+}

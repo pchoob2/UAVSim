@@ -1,0 +1,102 @@
+[
+ {
+  "blocks": 30,
+  "carriers": 50,
+  "plans": 593,
+  "resources": 1195,
+  "t_step1": 0.03310127500026283,
+  "t_vcg": 1.2521394519999376,
+  "t_clock": 1.9659809229997336,
+  "seed": 0
+ },
+ {
+  "blocks": 30,
+  "carriers": 50,
+  "plans": 572,
+  "resources": 1245,
+  "t_step1": 0.031682681999882334,
+  "t_vcg": 1.3170986439999979,
+  "t_clock": 2.203675156999452,
+  "seed": 1
+ },
+ {
+  "blocks": 48,
+  "carriers": 75,
+  "plans": 880,
+  "resources": 2089,
+  "t_step1": 0.05313207900053385,
+  "t_vcg": 2.761131152999951,
+  "t_clock": 4.104794497000512,
+  "seed": 0
+ },
+ {
+  "blocks": 48,
+  "carriers": 75,
+  "plans": 881,
+  "resources": 2013,
+  "t_step1": 0.055805310000323516,
+  "t_vcg": 2.3772605439999097,
+  "t_clock": 3.823014949000026,
+  "seed": 1
+ },
+ {
+  "blocks": 80,
+  "carriers": 100,
+  "plans": 1195,
+  "resources": 3576,
+  "t_step1": 0.08880881000004592,
+  "t_vcg": 6.536968794999666,
+  "t_clock": 9.981665806999445,
+  "seed": 0
+ },
+ {
+  "blocks": 80,
+  "carriers": 100,
+  "plans": 1192,
+  "resources": 3445,
+  "t_step1": 0.15701609499956248,
+  "t_vcg": 6.174281186000371,
+  "t_clock": 7.543316269999195,
+  "seed": 1
+ },
+ {
+  "blocks": 108,
+  "carriers": 150,
+  "plans": 1767,
+  "resources": 5294,
+  "t_step1": 0.16488652499992895,
+  "t_vcg": 15.216159909000453,
+  "t_clock": NaN,
+  "seed": 0
+ },
+ {
+  "blocks": 108,
+  "carriers": 150,
+  "plans": 1782,
+  "resources": 5559,
+  "t_step1": 0.1442499200002203,
+  "t_vcg": 11.947735433000162,
+  "t_clock": NaN,
+  "seed": 1
+ },
+ {
+  "blocks": 140,
+  "carriers": 200,
+  "plans": 2383,
+  "resources": 7655,
+  "t_step1": 0.2649775840000075,
+  "t_vcg": 42.461841305000235,
+  "t_clock": NaN,
+  "seed": 0
+ },
+ {
+  "blocks": 140,
+  "carriers": 200,
+  "plans": 2390,
+  "resources": 7742,
+  "t_step1": 0.3033213090002391,
+  "t_vcg": 38.635463522000464,
+  "t_clock": NaN,
+  "seed": 1
+ }
+]

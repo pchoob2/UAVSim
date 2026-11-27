@@ -1,0 +1,2066 @@
+[
+ {
+  "seed": 0,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": 3.552713678800501e-15
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.9285654793356848
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -2.5261851043677135
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.831851766193239
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": 1.7763568394002505e-15
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -3.1086244689504383e-15
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -2.886579864025407e-15
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -1.7763568394002505e-15
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.48203801147951375
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": 4.440892098500626e-16
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -2.155465681238578
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.3583925211052197
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.266910761669811
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -3.7771098391375464
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -1.9752864180129261
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.2804988890748188
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.6255107196869911
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.280498889074825
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.5642648097357839
+ },
+ {
+  "seed": 0,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.6255107196869867
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -1.7763568394002505e-15
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -3.552713678800501e-15
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -3.552713678800501e-15
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 1.7763568394002505e-15
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 2.6645352591003757e-15
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -0.1899665157550423
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -3.552713678800501e-15
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -0.021069806510006117
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -0.13571738347593865
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 3.552713678800501e-15
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 0.0
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -1.0658141036401503e-14
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -3.552713678800501e-15
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 7.105427357601002e-15
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 3.552713678800501e-15
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -7.105427357601002e-15
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 3.552713678800501e-15
+ },
+ {
+  "seed": 0,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -7.105427357601002e-15
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": -1.418714717956656
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": -0.4950045226805101
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": -0.13466653079262586
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.8594400369435142
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.7099485775208976
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -2.8720033277918127
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.4883050514476288
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.7099485775208869
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -2.1143056511165135
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -1.8956769741626776
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.09533889497493853
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -2.016384951209779
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.09533889497493675
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.055665743743360974
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.09911556393008425
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.05566574374335698
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.0556657437433592
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -4.6629367034256575e-15
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -7.105427357601002e-15
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.3757433763363007
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.3757433763362972
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": 8.881784197001252e-16
+ },
+ {
+  "seed": 1,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.3757433763362972
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -0.8963436899353958
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -3.552713678800501e-15
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -1.2991499223023233
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -0.8059103128633076
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -0.09043337707208465
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 2.6645352591003757e-15
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -1.3322676295501878e-15
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 4.440892098500626e-15
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 4.440892098500626e-16
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -3.1086244689504383e-15
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 1.7763568394002505e-15
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 0.0
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 1.7763568394002505e-15
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 3.552713678800501e-15
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 5.329070518200751e-15
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 1.7763568394002505e-15
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 3.552713678800501e-15
+ },
+ {
+  "seed": 1,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 1.7763568394002505e-15
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": -0.06757549831303244
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": -0.06757549831303011
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": -0.06757549831303872
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": -0.06757549831302972
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -2.198846961209925
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -4.440892098500626e-15
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.1504770066728498
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -2.198846961209926
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -1.3326342675453346
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.43445283177410676
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.40439283416267147
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -1.1242714405841232
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.4043928341626528
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -1.761073049033587
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.6136137060986235
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -8.881784197001252e-16
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.6136137060986289
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -1.1649592935661435
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.2628924408442388
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -2.220446049250313e-15
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -9.769962616701378e-15
+ },
+ {
+  "seed": 2,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.2628924408442437
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 1.4210854715202004e-14
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 7.105427357601002e-15
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 1.4210854715202004e-14
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 1.7763568394002505e-15
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -5.329070518200751e-15
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 3.552713678800501e-15
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 5.329070518200751e-15
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 8.881784197001252e-15
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 7.105427357601002e-15
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 0.0
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 1.7763568394002505e-15
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 2.4424906541753444e-15
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 1.0658141036401503e-14
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 6.217248937900877e-15
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 1.7763568394002505e-15
+ },
+ {
+  "seed": 2,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 7.993605777301127e-15
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": -0.41939314779480164
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": -0.41939314779480874
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": -0.09391770501624713
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": -0.01902382878999903
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.1852041993103839
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.7009668575783898
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.18520419931038035
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.1852041993103768
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.1852041993103697
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": 9.325873406851315e-15
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -2.886579864025407e-15
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.4356146536937018
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.43561465369371066
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.8305075541738902
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -1.3855363753118155
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.36510750533515335
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.7923290411782098
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": 7.105427357601002e-15
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.6464219784757077
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -1.2804635970873903
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -1.4210854715202004e-14
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -1.649849545932888
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -1.1157323924132605
+ },
+ {
+  "seed": 3,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.4263141296251707
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -3.552713678800501e-15
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -7.105427357601002e-15
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -0.01902382878999663
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -4.6074255521944e-15
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -3.774758283725532e-15
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -3.6637359812630166e-15
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -0.019023828790000405
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -0.09391770501624208
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -7.105427357601002e-15
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -0.09391770501624208
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -0.019023828789993757
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -0.019023828790004416
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -6.217248937900877e-15
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -4.440892098500626e-15
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 0.0
+ },
+ {
+  "seed": 3,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -2.6645352591003757e-15
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "kind": "losing, proportional",
+  "gain": -1.1957773504754388
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": -0.3627270896823633
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "kind": "unused, proportional",
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.3627270896823611
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.8373282266058251
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.5239442409654882
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.8373282266058268
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.8373282266058268
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.411140811711312
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.7487989322047826
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.6935108774060392
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.2823700656947268
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -1.159939743916103
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -1.1936035330215642
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.2732264946472607
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -1.9841979989210667
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.27322649464726334
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.27322649464726423
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -6.661338147750939e-16
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.07340149636737436
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.07340149636737436
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -0.07340149636737436
+ },
+ {
+  "seed": 4,
+  "side": "carrier",
+  "kind": "winning, per-plan",
+  "gain": -2.220446049250313e-16
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -3.552713678800501e-15
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 3.552713678800501e-15
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 1.0658141036401503e-14
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 3.552713678800501e-15
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -3.552713678800501e-15
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 3.552713678800501e-15
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 4.440892098500626e-15
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 7.993605777301127e-15
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 1.0658141036401503e-14
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 4.440892098500626e-15
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 7.105427357601002e-15
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 1.7763568394002505e-15
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": 0.0
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -7.993605777301127e-15
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -0.01017108746488704
+ },
+ {
+  "seed": 4,
+  "side": "owner",
+  "kind": "used, per-resource",
+  "gain": -8.881784197001252e-16
+ }
+]

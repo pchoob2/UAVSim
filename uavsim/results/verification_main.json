@@ -1,0 +1,21 @@
+{
+ "solver": {
+  "TS-Clock": {
+   "solves": 19341,
+   "non_optimal": 0,
+   "max_gap": 2.511053488997167e-16
+  },
+  "TS-VCG and benchmarks": {
+   "solves": 3889,
+   "non_optimal": 0,
+   "max_gap": 2.2062017932101267e-16
+  }
+ },
+ "instances": 100,
+ "max_abs_diff": {
+  "W_star": 0.0,
+  "vcg_subsidy": 0.0,
+  "clock_B0_welfare": 0.0,
+  "clock_Bbar_welfare": 0.0
+ }
+}

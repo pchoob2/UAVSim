@@ -1,0 +1,4322 @@
+[
+ {
+  "scenario": "moderate",
+  "seed": 0,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.8241857651125962,
+  "rounds": 155,
+  "subsidy": -0.20144046933893733
+ },
+ {
+  "scenario": "moderate",
+  "seed": 0,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.8241857651125962,
+  "rounds": 106,
+  "subsidy": -0.001151730819401564
+ },
+ {
+  "scenario": "moderate",
+  "seed": 0,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.3985699835308291,
+  "rounds": 71,
+  "subsidy": -1.0080033524348142
+ },
+ {
+  "scenario": "moderate",
+  "seed": 0,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.8241857651125962,
+  "rounds": 113,
+  "subsidy": -0.044708035515757416
+ },
+ {
+  "scenario": "moderate",
+  "seed": 0,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.8241857651125962,
+  "rounds": 106,
+  "subsidy": -0.001151730819401564
+ },
+ {
+  "scenario": "moderate",
+  "seed": 0,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.3985699835308291,
+  "rounds": 78,
+  "subsidy": -0.0776113086743333
+ },
+ {
+  "scenario": "moderate",
+  "seed": 0,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.3985699835308291,
+  "rounds": 113,
+  "subsidy": -0.12340150994628196
+ },
+ {
+  "scenario": "moderate",
+  "seed": 0,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.8241857651125962,
+  "rounds": 106,
+  "subsidy": -0.001151730819401564
+ },
+ {
+  "scenario": "moderate",
+  "seed": 0,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.06693667862955668,
+  "rounds": 102,
+  "subsidy": -0.011501201935925964
+ },
+ {
+  "scenario": "moderate",
+  "seed": 0,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.06693667862955668,
+  "rounds": 103,
+  "subsidy": -0.013915287399139276
+ },
+ {
+  "scenario": "moderate",
+  "seed": 0,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.8241857651125962,
+  "rounds": 106,
+  "subsidy": -0.001151730819401564
+ },
+ {
+  "scenario": "moderate",
+  "seed": 0,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.06693667862955668,
+  "rounds": 134,
+  "subsidy": -0.0010153477722478765
+ },
+ {
+  "scenario": "moderate",
+  "seed": 1,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.3797485167199041,
+  "rounds": 256,
+  "subsidy": -0.0532919439383015
+ },
+ {
+  "scenario": "moderate",
+  "seed": 1,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.32220511145575426,
+  "rounds": 149,
+  "subsidy": -0.04230466346237671
+ },
+ {
+  "scenario": "moderate",
+  "seed": 1,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.32220511145575426,
+  "rounds": 92,
+  "subsidy": -0.037984337644161315
+ },
+ {
+  "scenario": "moderate",
+  "seed": 1,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.32220511145575426,
+  "rounds": 163,
+  "subsidy": -0.35064733894040234
+ },
+ {
+  "scenario": "moderate",
+  "seed": 1,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.32220511145575426,
+  "rounds": 149,
+  "subsidy": -0.04230466346237671
+ },
+ {
+  "scenario": "moderate",
+  "seed": 1,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.32220511145575426,
+  "rounds": 124,
+  "subsidy": -0.1215136200902327
+ },
+ {
+  "scenario": "moderate",
+  "seed": 1,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.0,
+  "rounds": 164,
+  "subsidy": 0.0
+ },
+ {
+  "scenario": "moderate",
+  "seed": 1,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.32220511145575426,
+  "rounds": 149,
+  "subsidy": -0.04230466346237671
+ },
+ {
+  "scenario": "moderate",
+  "seed": 1,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.3797485167199041,
+  "rounds": 139,
+  "subsidy": -0.04165403239973786
+ },
+ {
+  "scenario": "moderate",
+  "seed": 1,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.3797485167199041,
+  "rounds": 151,
+  "subsidy": -0.03933473718893943
+ },
+ {
+  "scenario": "moderate",
+  "seed": 1,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.32220511145575426,
+  "rounds": 149,
+  "subsidy": -0.04230466346237671
+ },
+ {
+  "scenario": "moderate",
+  "seed": 1,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.32220511145575426,
+  "rounds": 161,
+  "subsidy": -0.03673839736645235
+ },
+ {
+  "scenario": "moderate",
+  "seed": 2,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.7568365750545137,
+  "rounds": 167,
+  "subsidy": -1.1171901224278251
+ },
+ {
+  "scenario": "moderate",
+  "seed": 2,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.7597521286431954,
+  "rounds": 108,
+  "subsidy": -0.7715363774860791
+ },
+ {
+  "scenario": "moderate",
+  "seed": 2,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.4572801456958625,
+  "rounds": 68,
+  "subsidy": -0.010886759138099222
+ },
+ {
+  "scenario": "moderate",
+  "seed": 2,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.8323266819547147,
+  "rounds": 115,
+  "subsidy": -1.9739592575061202
+ },
+ {
+  "scenario": "moderate",
+  "seed": 2,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.7597521286431954,
+  "rounds": 108,
+  "subsidy": -0.7715363774860791
+ },
+ {
+  "scenario": "moderate",
+  "seed": 2,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.34003623760780777,
+  "rounds": 92,
+  "subsidy": -0.7392991374721216
+ },
+ {
+  "scenario": "moderate",
+  "seed": 2,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.34003623760780777,
+  "rounds": 124,
+  "subsidy": -0.04012991940269295
+ },
+ {
+  "scenario": "moderate",
+  "seed": 2,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.7597521286431954,
+  "rounds": 108,
+  "subsidy": -0.7715363774860791
+ },
+ {
+  "scenario": "moderate",
+  "seed": 2,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.36396448115844293,
+  "rounds": 98,
+  "subsidy": -0.054809850606845956
+ },
+ {
+  "scenario": "moderate",
+  "seed": 2,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.3641215503936902,
+  "rounds": 108,
+  "subsidy": -1.0316193361000199
+ },
+ {
+  "scenario": "moderate",
+  "seed": 2,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.7597521286431954,
+  "rounds": 108,
+  "subsidy": -0.7715363774860791
+ },
+ {
+  "scenario": "moderate",
+  "seed": 2,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.17971917900954554,
+  "rounds": 130,
+  "subsidy": -1.152036333323836
+ },
+ {
+  "scenario": "moderate",
+  "seed": 3,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.32899861919089235,
+  "rounds": 188,
+  "subsidy": -0.11295950789445453
+ },
+ {
+  "scenario": "moderate",
+  "seed": 3,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.22741465585381077,
+  "rounds": 116,
+  "subsidy": -0.14357293476744015
+ },
+ {
+  "scenario": "moderate",
+  "seed": 3,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.025016424841247584,
+  "rounds": 72,
+  "subsidy": -0.004642021270867991
+ },
+ {
+  "scenario": "moderate",
+  "seed": 3,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.22741465585381077,
+  "rounds": 120,
+  "subsidy": -0.3182294242437971
+ },
+ {
+  "scenario": "moderate",
+  "seed": 3,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.22741465585381077,
+  "rounds": 116,
+  "subsidy": -0.14357293476744015
+ },
+ {
+  "scenario": "moderate",
+  "seed": 3,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.025016424841247584,
+  "rounds": 99,
+  "subsidy": -0.026987792135760635
+ },
+ {
+  "scenario": "moderate",
+  "seed": 3,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.0,
+  "rounds": 132,
+  "subsidy": 0.0
+ },
+ {
+  "scenario": "moderate",
+  "seed": 3,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.22741465585381077,
+  "rounds": 116,
+  "subsidy": -0.14357293476744015
+ },
+ {
+  "scenario": "moderate",
+  "seed": 3,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.32899861919089235,
+  "rounds": 100,
+  "subsidy": -0.11179558838152914
+ },
+ {
+  "scenario": "moderate",
+  "seed": 3,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.32899861919089235,
+  "rounds": 107,
+  "subsidy": -0.12620612021291766
+ },
+ {
+  "scenario": "moderate",
+  "seed": 3,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.22741465585381077,
+  "rounds": 116,
+  "subsidy": -0.14357293476744015
+ },
+ {
+  "scenario": "moderate",
+  "seed": 3,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.025016424841247584,
+  "rounds": 131,
+  "subsidy": -0.005292791679348818
+ },
+ {
+  "scenario": "moderate",
+  "seed": 4,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.0,
+  "rounds": 288,
+  "subsidy": 0.0
+ },
+ {
+  "scenario": "moderate",
+  "seed": 4,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.0,
+  "rounds": 149,
+  "subsidy": 0.0
+ },
+ {
+  "scenario": "moderate",
+  "seed": 4,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.0,
+  "rounds": 76,
+  "subsidy": 0.0
+ },
+ {
+  "scenario": "moderate",
+  "seed": 4,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.0,
+  "rounds": 149,
+  "subsidy": 0.0
+ },
+ {
+  "scenario": "moderate",
+  "seed": 4,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.0,
+  "rounds": 149,
+  "subsidy": 0.0
+ },
+ {
+  "scenario": "moderate",
+  "seed": 4,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.0,
+  "rounds": 142,
+  "subsidy": 0.0
+ },
+ {
+  "scenario": "moderate",
+  "seed": 4,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.0,
+  "rounds": 149,
+  "subsidy": 0.0
+ },
+ {
+  "scenario": "moderate",
+  "seed": 4,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.0,
+  "rounds": 149,
+  "subsidy": 0.0
+ },
+ {
+  "scenario": "moderate",
+  "seed": 4,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.0,
+  "rounds": 149,
+  "subsidy": 0.0
+ },
+ {
+  "scenario": "moderate",
+  "seed": 4,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.0,
+  "rounds": 149,
+  "subsidy": 0.0
+ },
+ {
+  "scenario": "moderate",
+  "seed": 4,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.0,
+  "rounds": 149,
+  "subsidy": 0.0
+ },
+ {
+  "scenario": "moderate",
+  "seed": 4,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.0,
+  "rounds": 149,
+  "subsidy": 0.0
+ },
+ {
+  "scenario": "moderate",
+  "seed": 5,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.7446534438776948,
+  "rounds": 165,
+  "subsidy": -0.026164763673477864
+ },
+ {
+  "scenario": "moderate",
+  "seed": 5,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.7697319066336736,
+  "rounds": 92,
+  "subsidy": -1.0051052043786903
+ },
+ {
+  "scenario": "moderate",
+  "seed": 5,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.7697319066336736,
+  "rounds": 50,
+  "subsidy": -0.05844204787843843
+ },
+ {
+  "scenario": "moderate",
+  "seed": 5,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.7697319066336736,
+  "rounds": 92,
+  "subsidy": -0.6105456659591155
+ },
+ {
+  "scenario": "moderate",
+  "seed": 5,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.7697319066336736,
+  "rounds": 92,
+  "subsidy": -1.0051052043786903
+ },
+ {
+  "scenario": "moderate",
+  "seed": 5,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.766676941386847,
+  "rounds": 84,
+  "subsidy": -1.16833238141297
+ },
+ {
+  "scenario": "moderate",
+  "seed": 5,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.7697319066336736,
+  "rounds": 94,
+  "subsidy": -0.0882430512417649
+ },
+ {
+  "scenario": "moderate",
+  "seed": 5,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.7697319066336736,
+  "rounds": 92,
+  "subsidy": -1.0051052043786903
+ },
+ {
+  "scenario": "moderate",
+  "seed": 5,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.766676941386847,
+  "rounds": 90,
+  "subsidy": -2.184730057783975
+ },
+ {
+  "scenario": "moderate",
+  "seed": 5,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.766676941386847,
+  "rounds": 90,
+  "subsidy": -0.8985887974625371
+ },
+ {
+  "scenario": "moderate",
+  "seed": 5,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.7697319066336736,
+  "rounds": 92,
+  "subsidy": -1.0051052043786903
+ },
+ {
+  "scenario": "moderate",
+  "seed": 5,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.7697319066336736,
+  "rounds": 99,
+  "subsidy": -0.07278429650011375
+ },
+ {
+  "scenario": "moderate",
+  "seed": 6,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.38381994464495045,
+  "rounds": 162,
+  "subsidy": -0.3516027969379474
+ },
+ {
+  "scenario": "moderate",
+  "seed": 6,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.24769788734997553,
+  "rounds": 102,
+  "subsidy": -0.0707917784777834
+ },
+ {
+  "scenario": "moderate",
+  "seed": 6,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.1334140590950471,
+  "rounds": 55,
+  "subsidy": -0.2357532704555021
+ },
+ {
+  "scenario": "moderate",
+  "seed": 6,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.24769788734997553,
+  "rounds": 103,
+  "subsidy": -0.03248707671672779
+ },
+ {
+  "scenario": "moderate",
+  "seed": 6,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.24769788734997553,
+  "rounds": 102,
+  "subsidy": -0.0707917784777834
+ },
+ {
+  "scenario": "moderate",
+  "seed": 6,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.1334140590950471,
+  "rounds": 83,
+  "subsidy": -0.24084182047296976
+ },
+ {
+  "scenario": "moderate",
+  "seed": 6,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.1334140590950471,
+  "rounds": 106,
+  "subsidy": -0.2228943650916052
+ },
+ {
+  "scenario": "moderate",
+  "seed": 6,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.24769788734997553,
+  "rounds": 102,
+  "subsidy": -0.0707917784777834
+ },
+ {
+  "scenario": "moderate",
+  "seed": 6,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.38381994464495045,
+  "rounds": 87,
+  "subsidy": -0.3678043307759573
+ },
+ {
+  "scenario": "moderate",
+  "seed": 6,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.24769788734997553,
+  "rounds": 85,
+  "subsidy": -0.07850604710002829
+ },
+ {
+  "scenario": "moderate",
+  "seed": 6,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.24769788734997553,
+  "rounds": 102,
+  "subsidy": -0.0707917784777834
+ },
+ {
+  "scenario": "moderate",
+  "seed": 6,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.1334140590950471,
+  "rounds": 106,
+  "subsidy": -0.3957690073838245
+ },
+ {
+  "scenario": "moderate",
+  "seed": 7,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.22540384652572693,
+  "rounds": 205,
+  "subsidy": -0.6743660250237631
+ },
+ {
+  "scenario": "moderate",
+  "seed": 7,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.4217307046420705,
+  "rounds": 114,
+  "subsidy": -0.05870434260876056
+ },
+ {
+  "scenario": "moderate",
+  "seed": 7,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.4217307046420705,
+  "rounds": 70,
+  "subsidy": -0.008659873346187119
+ },
+ {
+  "scenario": "moderate",
+  "seed": 7,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.4217307046420705,
+  "rounds": 115,
+  "subsidy": -0.04772806212699887
+ },
+ {
+  "scenario": "moderate",
+  "seed": 7,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.4217307046420705,
+  "rounds": 114,
+  "subsidy": -0.05870434260876056
+ },
+ {
+  "scenario": "moderate",
+  "seed": 7,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.4340843564505279,
+  "rounds": 96,
+  "subsidy": -0.5567991404770849
+ },
+ {
+  "scenario": "moderate",
+  "seed": 7,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.4340843564505279,
+  "rounds": 128,
+  "subsidy": -0.6186646034366063
+ },
+ {
+  "scenario": "moderate",
+  "seed": 7,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.4217307046420705,
+  "rounds": 114,
+  "subsidy": -0.05870434260876056
+ },
+ {
+  "scenario": "moderate",
+  "seed": 7,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.19668251816903387,
+  "rounds": 113,
+  "subsidy": -0.040456266212032244
+ },
+ {
+  "scenario": "moderate",
+  "seed": 7,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.22540384652572693,
+  "rounds": 128,
+  "subsidy": -0.6997000097460369
+ },
+ {
+  "scenario": "moderate",
+  "seed": 7,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.4217307046420705,
+  "rounds": 114,
+  "subsidy": -0.05870434260876056
+ },
+ {
+  "scenario": "moderate",
+  "seed": 7,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.4217307046420705,
+  "rounds": 126,
+  "subsidy": -0.037439475667811806
+ },
+ {
+  "scenario": "moderate",
+  "seed": 8,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.0,
+  "rounds": 406,
+  "subsidy": 0.0
+ },
+ {
+  "scenario": "moderate",
+  "seed": 8,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.0,
+  "rounds": 226,
+  "subsidy": 0.0
+ },
+ {
+  "scenario": "moderate",
+  "seed": 8,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.0,
+  "rounds": 118,
+  "subsidy": 0.0
+ },
+ {
+  "scenario": "moderate",
+  "seed": 8,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.42734639045243583,
+  "rounds": 235,
+  "subsidy": -0.05332618875654127
+ },
+ {
+  "scenario": "moderate",
+  "seed": 8,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.0,
+  "rounds": 226,
+  "subsidy": 0.0
+ },
+ {
+  "scenario": "moderate",
+  "seed": 8,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.0,
+  "rounds": 196,
+  "subsidy": 0.0
+ },
+ {
+  "scenario": "moderate",
+  "seed": 8,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.0,
+  "rounds": 224,
+  "subsidy": 0.0
+ },
+ {
+  "scenario": "moderate",
+  "seed": 8,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.0,
+  "rounds": 226,
+  "subsidy": 0.0
+ },
+ {
+  "scenario": "moderate",
+  "seed": 8,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.40367563764608666,
+  "rounds": 204,
+  "subsidy": -0.03953299063190041
+ },
+ {
+  "scenario": "moderate",
+  "seed": 8,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.5731389784595565,
+  "rounds": 166,
+  "subsidy": -0.07897898978096585
+ },
+ {
+  "scenario": "moderate",
+  "seed": 8,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.0,
+  "rounds": 226,
+  "subsidy": 0.0
+ },
+ {
+  "scenario": "moderate",
+  "seed": 8,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.0,
+  "rounds": 188,
+  "subsidy": 0.0
+ },
+ {
+  "scenario": "moderate",
+  "seed": 9,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.8208084786021452,
+  "rounds": 165,
+  "subsidy": -1.1085869740567844
+ },
+ {
+  "scenario": "moderate",
+  "seed": 9,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.8208084786021452,
+  "rounds": 107,
+  "subsidy": -0.1234647119358705
+ },
+ {
+  "scenario": "moderate",
+  "seed": 9,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.8028721301125933,
+  "rounds": 66,
+  "subsidy": -1.5265833478294368
+ },
+ {
+  "scenario": "moderate",
+  "seed": 9,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.8742820867270875,
+  "rounds": 124,
+  "subsidy": -0.7017830846296569
+ },
+ {
+  "scenario": "moderate",
+  "seed": 9,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.8208084786021452,
+  "rounds": 107,
+  "subsidy": -0.1234647119358705
+ },
+ {
+  "scenario": "moderate",
+  "seed": 9,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.4874383276239195,
+  "rounds": 82,
+  "subsidy": -1.3133185229735727
+ },
+ {
+  "scenario": "moderate",
+  "seed": 9,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.8028721301125933,
+  "rounds": 112,
+  "subsidy": -1.1696399895140317
+ },
+ {
+  "scenario": "moderate",
+  "seed": 9,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.8208084786021452,
+  "rounds": 107,
+  "subsidy": -0.1234647119358705
+ },
+ {
+  "scenario": "moderate",
+  "seed": 9,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.39759146818312585,
+  "rounds": 92,
+  "subsidy": -0.801895502662437
+ },
+ {
+  "scenario": "moderate",
+  "seed": 9,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.8565103047529016,
+  "rounds": 110,
+  "subsidy": -0.6993675142050577
+ },
+ {
+  "scenario": "moderate",
+  "seed": 9,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.8208084786021452,
+  "rounds": 107,
+  "subsidy": -0.1234647119358705
+ },
+ {
+  "scenario": "moderate",
+  "seed": 9,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.0,
+  "rounds": 106,
+  "subsidy": 0.0
+ },
+ {
+  "scenario": "moderate",
+  "seed": 10,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.7804656451733465,
+  "rounds": 146,
+  "subsidy": -0.448121615874177
+ },
+ {
+  "scenario": "moderate",
+  "seed": 10,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.7804656451733465,
+  "rounds": 90,
+  "subsidy": -0.2509795689882992
+ },
+ {
+  "scenario": "moderate",
+  "seed": 10,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.8486982931551144,
+  "rounds": 53,
+  "subsidy": -0.35362032571408264
+ },
+ {
+  "scenario": "moderate",
+  "seed": 10,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.7804656451733465,
+  "rounds": 90,
+  "subsidy": -0.11717283822881797
+ },
+ {
+  "scenario": "moderate",
+  "seed": 10,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.7804656451733465,
+  "rounds": 90,
+  "subsidy": -0.2509795689882992
+ },
+ {
+  "scenario": "moderate",
+  "seed": 10,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.8486982931551144,
+  "rounds": 76,
+  "subsidy": -0.4588140715209015
+ },
+ {
+  "scenario": "moderate",
+  "seed": 10,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.8486982931551144,
+  "rounds": 100,
+  "subsidy": -0.14734657957692932
+ },
+ {
+  "scenario": "moderate",
+  "seed": 10,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.7804656451733465,
+  "rounds": 90,
+  "subsidy": -0.2509795689882992
+ },
+ {
+  "scenario": "moderate",
+  "seed": 10,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.8523529763325016,
+  "rounds": 80,
+  "subsidy": -0.1668490338178188
+ },
+ {
+  "scenario": "moderate",
+  "seed": 10,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.7804656451733465,
+  "rounds": 82,
+  "subsidy": -0.5878889364845943
+ },
+ {
+  "scenario": "moderate",
+  "seed": 10,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.7804656451733465,
+  "rounds": 90,
+  "subsidy": -0.2509795689882992
+ },
+ {
+  "scenario": "moderate",
+  "seed": 10,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.8486982931551144,
+  "rounds": 102,
+  "subsidy": -0.3207236935358857
+ },
+ {
+  "scenario": "moderate",
+  "seed": 11,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.3807237044236994,
+  "rounds": 311,
+  "subsidy": -0.03224950593369158
+ },
+ {
+  "scenario": "moderate",
+  "seed": 11,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.3734368740723841,
+  "rounds": 178,
+  "subsidy": -0.05346270969130629
+ },
+ {
+  "scenario": "moderate",
+  "seed": 11,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.11578870039700673,
+  "rounds": 105,
+  "subsidy": -0.2535784733706583
+ },
+ {
+  "scenario": "moderate",
+  "seed": 11,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.3734368740723841,
+  "rounds": 183,
+  "subsidy": -0.03285991906497898
+ },
+ {
+  "scenario": "moderate",
+  "seed": 11,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.3734368740723841,
+  "rounds": 178,
+  "subsidy": -0.05346270969130629
+ },
+ {
+  "scenario": "moderate",
+  "seed": 11,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.11578870039700673,
+  "rounds": 156,
+  "subsidy": -0.3047618253075912
+ },
+ {
+  "scenario": "moderate",
+  "seed": 11,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.11578870039700673,
+  "rounds": 189,
+  "subsidy": -0.13536819441241077
+ },
+ {
+  "scenario": "moderate",
+  "seed": 11,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.3734368740723841,
+  "rounds": 178,
+  "subsidy": -0.05346270969130629
+ },
+ {
+  "scenario": "moderate",
+  "seed": 11,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.04425974825504426,
+  "rounds": 177,
+  "subsidy": -0.08505803325438177
+ },
+ {
+  "scenario": "moderate",
+  "seed": 11,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.8530565252771592,
+  "rounds": 154,
+  "subsidy": -0.4514705471621241
+ },
+ {
+  "scenario": "moderate",
+  "seed": 11,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.3734368740723841,
+  "rounds": 178,
+  "subsidy": -0.05346270969130629
+ },
+ {
+  "scenario": "moderate",
+  "seed": 11,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.11578870039700673,
+  "rounds": 189,
+  "subsidy": -0.19564036655524886
+ },
+ {
+  "scenario": "moderate",
+  "seed": 12,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.4994177602864434,
+  "rounds": 156,
+  "subsidy": -0.36930816303327063
+ },
+ {
+  "scenario": "moderate",
+  "seed": 12,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.7812312258191204,
+  "rounds": 95,
+  "subsidy": -0.06307907244845978
+ },
+ {
+  "scenario": "moderate",
+  "seed": 12,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.40792108469044924,
+  "rounds": 75,
+  "subsidy": -0.0703449064178927
+ },
+ {
+  "scenario": "moderate",
+  "seed": 12,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.7812312258191204,
+  "rounds": 100,
+  "subsidy": -0.0834003189636654
+ },
+ {
+  "scenario": "moderate",
+  "seed": 12,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.7812312258191204,
+  "rounds": 95,
+  "subsidy": -0.06307907244845978
+ },
+ {
+  "scenario": "moderate",
+  "seed": 12,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.40792108469044924,
+  "rounds": 93,
+  "subsidy": -0.1035288107739758
+ },
+ {
+  "scenario": "moderate",
+  "seed": 12,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.34870422246566585,
+  "rounds": 132,
+  "subsidy": -0.013507090928236654
+ },
+ {
+  "scenario": "moderate",
+  "seed": 12,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.7812312258191204,
+  "rounds": 95,
+  "subsidy": -0.06307907244845978
+ },
+ {
+  "scenario": "moderate",
+  "seed": 12,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.4994177602864434,
+  "rounds": 86,
+  "subsidy": -0.5320704231037885
+ },
+ {
+  "scenario": "moderate",
+  "seed": 12,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.4994177602864434,
+  "rounds": 93,
+  "subsidy": -0.05832475743104837
+ },
+ {
+  "scenario": "moderate",
+  "seed": 12,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.7812312258191204,
+  "rounds": 95,
+  "subsidy": -0.06307907244845978
+ },
+ {
+  "scenario": "moderate",
+  "seed": 12,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.40792108469044924,
+  "rounds": 121,
+  "subsidy": -0.050635430618966026
+ },
+ {
+  "scenario": "moderate",
+  "seed": 13,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.527938070260943,
+  "rounds": 173,
+  "subsidy": -0.03379703355321162
+ },
+ {
+  "scenario": "moderate",
+  "seed": 13,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.527938070260943,
+  "rounds": 124,
+  "subsidy": -0.06939419904400879
+ },
+ {
+  "scenario": "moderate",
+  "seed": 13,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.8264401403715028,
+  "rounds": 65,
+  "subsidy": -0.12060877662081282
+ },
+ {
+  "scenario": "moderate",
+  "seed": 13,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.527938070260943,
+  "rounds": 128,
+  "subsidy": -0.009968993390128134
+ },
+ {
+  "scenario": "moderate",
+  "seed": 13,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.527938070260943,
+  "rounds": 124,
+  "subsidy": -0.06939419904400879
+ },
+ {
+  "scenario": "moderate",
+  "seed": 13,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.8264401403715028,
+  "rounds": 84,
+  "subsidy": -0.0018609918908261136
+ },
+ {
+  "scenario": "moderate",
+  "seed": 13,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.8264401403715028,
+  "rounds": 120,
+  "subsidy": -0.06439199677942042
+ },
+ {
+  "scenario": "moderate",
+  "seed": 13,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.527938070260943,
+  "rounds": 124,
+  "subsidy": -0.06939419904400879
+ },
+ {
+  "scenario": "moderate",
+  "seed": 13,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.6092150504901019,
+  "rounds": 91,
+  "subsidy": -0.7226175402535571
+ },
+ {
+  "scenario": "moderate",
+  "seed": 13,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.5006497862479811,
+  "rounds": 105,
+  "subsidy": -1.508687265431056
+ },
+ {
+  "scenario": "moderate",
+  "seed": 13,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.527938070260943,
+  "rounds": 124,
+  "subsidy": -0.06939419904400879
+ },
+ {
+  "scenario": "moderate",
+  "seed": 13,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.5720685983524545,
+  "rounds": 121,
+  "subsidy": -0.1480934287422322
+ },
+ {
+  "scenario": "moderate",
+  "seed": 14,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.5572147156731394,
+  "rounds": 162,
+  "subsidy": -0.0870233754244385
+ },
+ {
+  "scenario": "moderate",
+  "seed": 14,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.5572147156731394,
+  "rounds": 104,
+  "subsidy": -0.04586625854966542
+ },
+ {
+  "scenario": "moderate",
+  "seed": 14,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.3634767209944336,
+  "rounds": 61,
+  "subsidy": -0.08202536233480018
+ },
+ {
+  "scenario": "moderate",
+  "seed": 14,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.5572147156731394,
+  "rounds": 106,
+  "subsidy": -0.008622786243504876
+ },
+ {
+  "scenario": "moderate",
+  "seed": 14,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.5572147156731394,
+  "rounds": 104,
+  "subsidy": -0.04586625854966542
+ },
+ {
+  "scenario": "moderate",
+  "seed": 14,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.22743137270611335,
+  "rounds": 87,
+  "subsidy": -0.41475251830317916
+ },
+ {
+  "scenario": "moderate",
+  "seed": 14,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.22743137270611335,
+  "rounds": 109,
+  "subsidy": -0.3238536885086777
+ },
+ {
+  "scenario": "moderate",
+  "seed": 14,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.5572147156731394,
+  "rounds": 104,
+  "subsidy": -0.04586625854966542
+ },
+ {
+  "scenario": "moderate",
+  "seed": 14,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.38129752975500564,
+  "rounds": 83,
+  "subsidy": -0.26028145055908025
+ },
+ {
+  "scenario": "moderate",
+  "seed": 14,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.3634767209944336,
+  "rounds": 90,
+  "subsidy": -0.6372227560862105
+ },
+ {
+  "scenario": "moderate",
+  "seed": 14,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.5572147156731394,
+  "rounds": 104,
+  "subsidy": -0.04586625854966542
+ },
+ {
+  "scenario": "moderate",
+  "seed": 14,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.22743137270611335,
+  "rounds": 109,
+  "subsidy": -0.6437568592882907
+ },
+ {
+  "scenario": "moderate",
+  "seed": 15,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.4488066184347887,
+  "rounds": 257,
+  "subsidy": -0.4667733731383965
+ },
+ {
+  "scenario": "moderate",
+  "seed": 15,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.5705071429746154,
+  "rounds": 134,
+  "subsidy": -0.24084676148448736
+ },
+ {
+  "scenario": "moderate",
+  "seed": 15,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.5664132525977926,
+  "rounds": 74,
+  "subsidy": -0.3000906461971695
+ },
+ {
+  "scenario": "moderate",
+  "seed": 15,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.5664132525977926,
+  "rounds": 135,
+  "subsidy": -0.6865006317256963
+ },
+ {
+  "scenario": "moderate",
+  "seed": 15,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.5705071429746154,
+  "rounds": 134,
+  "subsidy": -0.24084676148448736
+ },
+ {
+  "scenario": "moderate",
+  "seed": 15,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.41489597268086176,
+  "rounds": 127,
+  "subsidy": -1.8488172622992334
+ },
+ {
+  "scenario": "moderate",
+  "seed": 15,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.5664132525977926,
+  "rounds": 143,
+  "subsidy": -0.29308892959782185
+ },
+ {
+  "scenario": "moderate",
+  "seed": 15,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.5705071429746154,
+  "rounds": 134,
+  "subsidy": -0.24084676148448736
+ },
+ {
+  "scenario": "moderate",
+  "seed": 15,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.4393418677850943,
+  "rounds": 133,
+  "subsidy": -1.1463922545745557
+ },
+ {
+  "scenario": "moderate",
+  "seed": 15,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.7412880653729225,
+  "rounds": 133,
+  "subsidy": -0.9498535002780955
+ },
+ {
+  "scenario": "moderate",
+  "seed": 15,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.5705071429746154,
+  "rounds": 134,
+  "subsidy": -0.24084676148448736
+ },
+ {
+  "scenario": "moderate",
+  "seed": 15,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.41489597268086176,
+  "rounds": 145,
+  "subsidy": -1.4246728396440993
+ },
+ {
+  "scenario": "moderate",
+  "seed": 16,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.7640784047340041,
+  "rounds": 151,
+  "subsidy": -0.0023666323754980567
+ },
+ {
+  "scenario": "moderate",
+  "seed": 16,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.7788838004422927,
+  "rounds": 105,
+  "subsidy": -2.4145459538771874
+ },
+ {
+  "scenario": "moderate",
+  "seed": 16,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.5971151559806558,
+  "rounds": 68,
+  "subsidy": -0.12306864647960936
+ },
+ {
+  "scenario": "moderate",
+  "seed": 16,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.7854146011077634,
+  "rounds": 116,
+  "subsidy": -0.49443290665869455
+ },
+ {
+  "scenario": "moderate",
+  "seed": 16,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.7788838004422927,
+  "rounds": 105,
+  "subsidy": -2.4145459538771874
+ },
+ {
+  "scenario": "moderate",
+  "seed": 16,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.5071807952880245,
+  "rounds": 80,
+  "subsidy": -0.010871115323457303
+ },
+ {
+  "scenario": "moderate",
+  "seed": 16,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.5071807952880245,
+  "rounds": 119,
+  "subsidy": -0.11331591691777732
+ },
+ {
+  "scenario": "moderate",
+  "seed": 16,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.7788838004422927,
+  "rounds": 105,
+  "subsidy": -2.4145459538771874
+ },
+ {
+  "scenario": "moderate",
+  "seed": 16,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.7877119173455112,
+  "rounds": 83,
+  "subsidy": -1.3445285816315575
+ },
+ {
+  "scenario": "moderate",
+  "seed": 16,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.7877119173455112,
+  "rounds": 88,
+  "subsidy": -1.484573677749097
+ },
+ {
+  "scenario": "moderate",
+  "seed": 16,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.7788838004422927,
+  "rounds": 105,
+  "subsidy": -2.4145459538771874
+ },
+ {
+  "scenario": "moderate",
+  "seed": 16,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.5071807952880245,
+  "rounds": 113,
+  "subsidy": -0.4003004774945147
+ },
+ {
+  "scenario": "moderate",
+  "seed": 17,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.1838501150662158,
+  "rounds": 203,
+  "subsidy": -0.4602382717168694
+ },
+ {
+  "scenario": "moderate",
+  "seed": 17,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.1838501150662158,
+  "rounds": 130,
+  "subsidy": -0.06656934881112608
+ },
+ {
+  "scenario": "moderate",
+  "seed": 17,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.10166143783600833,
+  "rounds": 78,
+  "subsidy": -0.22274236719415663
+ },
+ {
+  "scenario": "moderate",
+  "seed": 17,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.1838501150662158,
+  "rounds": 136,
+  "subsidy": -0.012784255200873229
+ },
+ {
+  "scenario": "moderate",
+  "seed": 17,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.1838501150662158,
+  "rounds": 130,
+  "subsidy": -0.06656934881112608
+ },
+ {
+  "scenario": "moderate",
+  "seed": 17,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.10166143783600833,
+  "rounds": 103,
+  "subsidy": -0.5124553189196761
+ },
+ {
+  "scenario": "moderate",
+  "seed": 17,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.10166143783600833,
+  "rounds": 136,
+  "subsidy": -0.19064373098448417
+ },
+ {
+  "scenario": "moderate",
+  "seed": 17,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.1838501150662158,
+  "rounds": 130,
+  "subsidy": -0.06656934881112608
+ },
+ {
+  "scenario": "moderate",
+  "seed": 17,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.18806584111522695,
+  "rounds": 115,
+  "subsidy": -0.05726673754245937
+ },
+ {
+  "scenario": "moderate",
+  "seed": 17,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.1838501150662158,
+  "rounds": 121,
+  "subsidy": -0.2005042787934488
+ },
+ {
+  "scenario": "moderate",
+  "seed": 17,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.1838501150662158,
+  "rounds": 130,
+  "subsidy": -0.06656934881112608
+ },
+ {
+  "scenario": "moderate",
+  "seed": 17,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.10166143783600833,
+  "rounds": 136,
+  "subsidy": -0.350517292435343
+ },
+ {
+  "scenario": "moderate",
+  "seed": 18,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.49270285676220343,
+  "rounds": 199,
+  "subsidy": -0.08953721393130287
+ },
+ {
+  "scenario": "moderate",
+  "seed": 18,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.49714446859021255,
+  "rounds": 120,
+  "subsidy": -0.025659817882280223
+ },
+ {
+  "scenario": "moderate",
+  "seed": 18,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.46442057548441906,
+  "rounds": 67,
+  "subsidy": -2.810703313464641
+ },
+ {
+  "scenario": "moderate",
+  "seed": 18,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.62886615470446,
+  "rounds": 129,
+  "subsidy": -0.3010147403162229
+ },
+ {
+  "scenario": "moderate",
+  "seed": 18,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.49714446859021255,
+  "rounds": 120,
+  "subsidy": -0.025659817882280223
+ },
+ {
+  "scenario": "moderate",
+  "seed": 18,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.4673110453069116,
+  "rounds": 94,
+  "subsidy": -0.0028783834007963804
+ },
+ {
+  "scenario": "moderate",
+  "seed": 18,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.43458715220111804,
+  "rounds": 121,
+  "subsidy": -2.2846201433763804
+ },
+ {
+  "scenario": "moderate",
+  "seed": 18,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.49714446859021255,
+  "rounds": 120,
+  "subsidy": -0.025659817882280223
+ },
+ {
+  "scenario": "moderate",
+  "seed": 18,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.6244245428764509,
+  "rounds": 110,
+  "subsidy": -0.09487939496076336
+ },
+ {
+  "scenario": "moderate",
+  "seed": 18,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.5027017693418014,
+  "rounds": 119,
+  "subsidy": -0.12372296206397948
+ },
+ {
+  "scenario": "moderate",
+  "seed": 18,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.49714446859021255,
+  "rounds": 120,
+  "subsidy": -0.025659817882280223
+ },
+ {
+  "scenario": "moderate",
+  "seed": 18,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.43458715220111804,
+  "rounds": 120,
+  "subsidy": -3.8584548780826786
+ },
+ {
+  "scenario": "moderate",
+  "seed": 19,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.9315285446362661,
+  "rounds": 145,
+  "subsidy": -0.8766748160566848
+ },
+ {
+  "scenario": "moderate",
+  "seed": 19,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.9208926790055685,
+  "rounds": 93,
+  "subsidy": -0.21734794715388617
+ },
+ {
+  "scenario": "moderate",
+  "seed": 19,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.9208926790055685,
+  "rounds": 57,
+  "subsidy": -0.3132720193969476
+ },
+ {
+  "scenario": "moderate",
+  "seed": 19,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.9208926790055685,
+  "rounds": 94,
+  "subsidy": -0.3068756765277172
+ },
+ {
+  "scenario": "moderate",
+  "seed": 19,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.9208926790055685,
+  "rounds": 93,
+  "subsidy": -0.21734794715388617
+ },
+ {
+  "scenario": "moderate",
+  "seed": 19,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.9208926790055685,
+  "rounds": 79,
+  "subsidy": -0.3182421438244063
+ },
+ {
+  "scenario": "moderate",
+  "seed": 19,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.9208926790055685,
+  "rounds": 109,
+  "subsidy": -0.2812461417611125
+ },
+ {
+  "scenario": "moderate",
+  "seed": 19,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.9208926790055685,
+  "rounds": 93,
+  "subsidy": -0.21734794715388617
+ },
+ {
+  "scenario": "moderate",
+  "seed": 19,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.9315285446362661,
+  "rounds": 78,
+  "subsidy": -1.0539777689995304
+ },
+ {
+  "scenario": "moderate",
+  "seed": 19,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.9315285446362661,
+  "rounds": 82,
+  "subsidy": -0.28145021727631914
+ },
+ {
+  "scenario": "moderate",
+  "seed": 19,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.9208926790055685,
+  "rounds": 93,
+  "subsidy": -0.21734794715388617
+ },
+ {
+  "scenario": "moderate",
+  "seed": 19,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.6940998245504405,
+  "rounds": 109,
+  "subsidy": -0.3186442290312925
+ },
+ {
+  "scenario": "congested",
+  "seed": 0,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.3689430691320419,
+  "rounds": 156,
+  "subsidy": -0.0037973300004541244
+ },
+ {
+  "scenario": "congested",
+  "seed": 0,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.3561303689165178,
+  "rounds": 93,
+  "subsidy": -0.11399073413249994
+ },
+ {
+  "scenario": "congested",
+  "seed": 0,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.3561303689165178,
+  "rounds": 56,
+  "subsidy": -0.04025565092981864
+ },
+ {
+  "scenario": "congested",
+  "seed": 0,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.3561303689165178,
+  "rounds": 94,
+  "subsidy": -0.14791222160295447
+ },
+ {
+  "scenario": "congested",
+  "seed": 0,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.3561303689165178,
+  "rounds": 93,
+  "subsidy": -0.11399073413249994
+ },
+ {
+  "scenario": "congested",
+  "seed": 0,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.3561303689165178,
+  "rounds": 82,
+  "subsidy": -0.17987315957116756
+ },
+ {
+  "scenario": "congested",
+  "seed": 0,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.3561303689165178,
+  "rounds": 109,
+  "subsidy": -0.1410232857024738
+ },
+ {
+  "scenario": "congested",
+  "seed": 0,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.3561303689165178,
+  "rounds": 93,
+  "subsidy": -0.11399073413249994
+ },
+ {
+  "scenario": "congested",
+  "seed": 0,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.0,
+  "rounds": 85,
+  "subsidy": 0.0
+ },
+ {
+  "scenario": "congested",
+  "seed": 0,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.0,
+  "rounds": 97,
+  "subsidy": 0.0
+ },
+ {
+  "scenario": "congested",
+  "seed": 0,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.3561303689165178,
+  "rounds": 93,
+  "subsidy": -0.11399073413249994
+ },
+ {
+  "scenario": "congested",
+  "seed": 0,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.3561303689165178,
+  "rounds": 106,
+  "subsidy": -0.2574747994307991
+ },
+ {
+  "scenario": "congested",
+  "seed": 1,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.05062925326111243,
+  "rounds": 229,
+  "subsidy": -0.03005209041491108
+ },
+ {
+  "scenario": "congested",
+  "seed": 1,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.5217780983581757,
+  "rounds": 110,
+  "subsidy": -1.1551018653995797
+ },
+ {
+  "scenario": "congested",
+  "seed": 1,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.5217780983581757,
+  "rounds": 66,
+  "subsidy": -0.4444932658202738
+ },
+ {
+  "scenario": "congested",
+  "seed": 1,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.6012495551289883,
+  "rounds": 116,
+  "subsidy": -0.13944171808780226
+ },
+ {
+  "scenario": "congested",
+  "seed": 1,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.5217780983581757,
+  "rounds": 110,
+  "subsidy": -1.1551018653995797
+ },
+ {
+  "scenario": "congested",
+  "seed": 1,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.3819701206845166,
+  "rounds": 101,
+  "subsidy": -0.26897538106760166
+ },
+ {
+  "scenario": "congested",
+  "seed": 1,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.5217780983581757,
+  "rounds": 123,
+  "subsidy": -0.3352794124423575
+ },
+ {
+  "scenario": "congested",
+  "seed": 1,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.5217780983581757,
+  "rounds": 110,
+  "subsidy": -1.1551018653995797
+ },
+ {
+  "scenario": "congested",
+  "seed": 1,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.05062925326111243,
+  "rounds": 121,
+  "subsidy": -0.006849965304828398
+ },
+ {
+  "scenario": "congested",
+  "seed": 1,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.05062925326111243,
+  "rounds": 127,
+  "subsidy": -0.01025869037735272
+ },
+ {
+  "scenario": "congested",
+  "seed": 1,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.5217780983581757,
+  "rounds": 110,
+  "subsidy": -1.1551018653995797
+ },
+ {
+  "scenario": "congested",
+  "seed": 1,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.05062925326111243,
+  "rounds": 152,
+  "subsidy": -0.027966959390190116
+ },
+ {
+  "scenario": "congested",
+  "seed": 2,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.8866380234162816,
+  "rounds": 211,
+  "subsidy": -0.34092655093306234
+ },
+ {
+  "scenario": "congested",
+  "seed": 2,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.8661397487062575,
+  "rounds": 118,
+  "subsidy": -0.3661002386118497
+ },
+ {
+  "scenario": "congested",
+  "seed": 2,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.8465913430103172,
+  "rounds": 64,
+  "subsidy": -4.919121442715692
+ },
+ {
+  "scenario": "congested",
+  "seed": 2,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.8661397487062575,
+  "rounds": 119,
+  "subsidy": -0.5720799570147648
+ },
+ {
+  "scenario": "congested",
+  "seed": 2,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.8661397487062575,
+  "rounds": 118,
+  "subsidy": -0.3661002386118497
+ },
+ {
+  "scenario": "congested",
+  "seed": 2,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.8092868565750916,
+  "rounds": 112,
+  "subsidy": -0.0377235130068172
+ },
+ {
+  "scenario": "congested",
+  "seed": 2,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.7878598360808782,
+  "rounds": 125,
+  "subsidy": -0.7857851431751683
+ },
+ {
+  "scenario": "congested",
+  "seed": 2,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.8661397487062575,
+  "rounds": 118,
+  "subsidy": -0.3661002386118497
+ },
+ {
+  "scenario": "congested",
+  "seed": 2,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.8836855963838476,
+  "rounds": 108,
+  "subsidy": -1.150496156624989
+ },
+ {
+  "scenario": "congested",
+  "seed": 2,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.8778633925737931,
+  "rounds": 109,
+  "subsidy": -1.6508599334598912
+ },
+ {
+  "scenario": "congested",
+  "seed": 2,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.8661397487062575,
+  "rounds": 118,
+  "subsidy": -0.3661002386118497
+ },
+ {
+  "scenario": "congested",
+  "seed": 2,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.6971134536822362,
+  "rounds": 128,
+  "subsidy": -0.2626865185782421
+ },
+ {
+  "scenario": "congested",
+  "seed": 3,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.27902064829437817,
+  "rounds": 165,
+  "subsidy": -0.7030924014210154
+ },
+ {
+  "scenario": "congested",
+  "seed": 3,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.264271011808566,
+  "rounds": 89,
+  "subsidy": -0.32553133668940326
+ },
+ {
+  "scenario": "congested",
+  "seed": 3,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.6951419171625347,
+  "rounds": 53,
+  "subsidy": -0.32509413252727626
+ },
+ {
+  "scenario": "congested",
+  "seed": 3,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.264271011808566,
+  "rounds": 89,
+  "subsidy": -0.23887581110683165
+ },
+ {
+  "scenario": "congested",
+  "seed": 3,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.264271011808566,
+  "rounds": 89,
+  "subsidy": -0.32553133668940326
+ },
+ {
+  "scenario": "congested",
+  "seed": 3,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.6951419171625347,
+  "rounds": 84,
+  "subsidy": -0.4222887536977389
+ },
+ {
+  "scenario": "congested",
+  "seed": 3,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.6951419171625347,
+  "rounds": 104,
+  "subsidy": -0.11292782514775013
+ },
+ {
+  "scenario": "congested",
+  "seed": 3,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.264271011808566,
+  "rounds": 89,
+  "subsidy": -0.32553133668940326
+ },
+ {
+  "scenario": "congested",
+  "seed": 3,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.27902064829437817,
+  "rounds": 85,
+  "subsidy": -0.2673005825632728
+ },
+ {
+  "scenario": "congested",
+  "seed": 3,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.264271011808566,
+  "rounds": 87,
+  "subsidy": -1.3501970544456583
+ },
+ {
+  "scenario": "congested",
+  "seed": 3,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.264271011808566,
+  "rounds": 89,
+  "subsidy": -0.32553133668940326
+ },
+ {
+  "scenario": "congested",
+  "seed": 3,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.55215912159082,
+  "rounds": 108,
+  "subsidy": -0.2503845465279966
+ },
+ {
+  "scenario": "congested",
+  "seed": 4,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.759056456550621,
+  "rounds": 250,
+  "subsidy": -0.21877976085800555
+ },
+ {
+  "scenario": "congested",
+  "seed": 4,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.7705164782540704,
+  "rounds": 129,
+  "subsidy": -2.621736024310728
+ },
+ {
+  "scenario": "congested",
+  "seed": 4,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.7707073391050843,
+  "rounds": 68,
+  "subsidy": -2.969345586414498
+ },
+ {
+  "scenario": "congested",
+  "seed": 4,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.7705164782540704,
+  "rounds": 129,
+  "subsidy": -2.621736024310728
+ },
+ {
+  "scenario": "congested",
+  "seed": 4,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.7705164782540704,
+  "rounds": 129,
+  "subsidy": -2.621736024310728
+ },
+ {
+  "scenario": "congested",
+  "seed": 4,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.687360289159741,
+  "rounds": 126,
+  "subsidy": -3.61287348855366
+ },
+ {
+  "scenario": "congested",
+  "seed": 4,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.7707073391050843,
+  "rounds": 134,
+  "subsidy": -2.593276841513706
+ },
+ {
+  "scenario": "congested",
+  "seed": 4,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.7705164782540704,
+  "rounds": 129,
+  "subsidy": -2.621736024310728
+ },
+ {
+  "scenario": "congested",
+  "seed": 4,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.759056456550621,
+  "rounds": 127,
+  "subsidy": -1.2209847215656566
+ },
+ {
+  "scenario": "congested",
+  "seed": 4,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.756198116802993,
+  "rounds": 121,
+  "subsidy": -0.6170153398400302
+ },
+ {
+  "scenario": "congested",
+  "seed": 4,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.7705164782540704,
+  "rounds": 129,
+  "subsidy": -2.621736024310728
+ },
+ {
+  "scenario": "congested",
+  "seed": 4,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.03455788273648693,
+  "rounds": 154,
+  "subsidy": -0.002713395229275495
+ },
+ {
+  "scenario": "congested",
+  "seed": 5,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.6826260453461557,
+  "rounds": 119,
+  "subsidy": -0.21077816191332843
+ },
+ {
+  "scenario": "congested",
+  "seed": 5,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.7722230482294392,
+  "rounds": 73,
+  "subsidy": -1.9026188154511097
+ },
+ {
+  "scenario": "congested",
+  "seed": 5,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.7680278577894264,
+  "rounds": 39,
+  "subsidy": -0.00686201048013757
+ },
+ {
+  "scenario": "congested",
+  "seed": 5,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.7722230482294392,
+  "rounds": 73,
+  "subsidy": -1.8142840397819882
+ },
+ {
+  "scenario": "congested",
+  "seed": 5,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.7722230482294392,
+  "rounds": 73,
+  "subsidy": -1.9026188154511097
+ },
+ {
+  "scenario": "congested",
+  "seed": 5,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.7875650509665056,
+  "rounds": 66,
+  "subsidy": -0.25511948757761616
+ },
+ {
+  "scenario": "congested",
+  "seed": 5,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.7680278577894264,
+  "rounds": 77,
+  "subsidy": -0.04933802346645777
+ },
+ {
+  "scenario": "congested",
+  "seed": 5,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.7722230482294392,
+  "rounds": 73,
+  "subsidy": -1.9026188154511097
+ },
+ {
+  "scenario": "congested",
+  "seed": 5,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.6826260453461557,
+  "rounds": 62,
+  "subsidy": -0.244904238126324
+ },
+ {
+  "scenario": "congested",
+  "seed": 5,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.6826260453461557,
+  "rounds": 65,
+  "subsidy": -0.2525832209722445
+ },
+ {
+  "scenario": "congested",
+  "seed": 5,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.7722230482294392,
+  "rounds": 73,
+  "subsidy": -1.9026188154511097
+ },
+ {
+  "scenario": "congested",
+  "seed": 5,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.7680278577894264,
+  "rounds": 79,
+  "subsidy": -0.24795619850045014
+ },
+ {
+  "scenario": "congested",
+  "seed": 6,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.29037460132690335,
+  "rounds": 166,
+  "subsidy": -1.3193780892908507
+ },
+ {
+  "scenario": "congested",
+  "seed": 6,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.29037460132690335,
+  "rounds": 91,
+  "subsidy": -0.07041224530686563
+ },
+ {
+  "scenario": "congested",
+  "seed": 6,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.7089718843815279,
+  "rounds": 49,
+  "subsidy": -0.3328780096916262
+ },
+ {
+  "scenario": "congested",
+  "seed": 6,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.29037460132690335,
+  "rounds": 91,
+  "subsidy": -0.07041224530686563
+ },
+ {
+  "scenario": "congested",
+  "seed": 6,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.29037460132690335,
+  "rounds": 91,
+  "subsidy": -0.07041224530686563
+ },
+ {
+  "scenario": "congested",
+  "seed": 6,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.29037460132690335,
+  "rounds": 83,
+  "subsidy": -0.38449058199836017
+ },
+ {
+  "scenario": "congested",
+  "seed": 6,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.7089718843815279,
+  "rounds": 97,
+  "subsidy": -0.22284213226073035
+ },
+ {
+  "scenario": "congested",
+  "seed": 6,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.29037460132690335,
+  "rounds": 91,
+  "subsidy": -0.07041224530686563
+ },
+ {
+  "scenario": "congested",
+  "seed": 6,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.29037460132690335,
+  "rounds": 87,
+  "subsidy": -1.4009477750659913
+ },
+ {
+  "scenario": "congested",
+  "seed": 6,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.34803225180052855,
+  "rounds": 78,
+  "subsidy": -0.507772041106362
+ },
+ {
+  "scenario": "congested",
+  "seed": 6,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.29037460132690335,
+  "rounds": 91,
+  "subsidy": -0.07041224530686563
+ },
+ {
+  "scenario": "congested",
+  "seed": 6,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.6384197219519381,
+  "rounds": 100,
+  "subsidy": -0.23897174664680776
+ },
+ {
+  "scenario": "congested",
+  "seed": 7,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.4218248397544742,
+  "rounds": 131,
+  "subsidy": -0.13699247469037878
+ },
+ {
+  "scenario": "congested",
+  "seed": 7,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.41622310968155535,
+  "rounds": 77,
+  "subsidy": -0.08883335358449607
+ },
+ {
+  "scenario": "congested",
+  "seed": 7,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.37479902270427196,
+  "rounds": 46,
+  "subsidy": -0.10994113902502178
+ },
+ {
+  "scenario": "congested",
+  "seed": 7,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.41622310968155535,
+  "rounds": 77,
+  "subsidy": -0.08191814254971064
+ },
+ {
+  "scenario": "congested",
+  "seed": 7,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.41622310968155535,
+  "rounds": 77,
+  "subsidy": -0.08883335358449607
+ },
+ {
+  "scenario": "congested",
+  "seed": 7,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.41622310968155535,
+  "rounds": 70,
+  "subsidy": -0.18102032390121892
+ },
+ {
+  "scenario": "congested",
+  "seed": 7,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.37479902270427196,
+  "rounds": 90,
+  "subsidy": -0.08628127213245307
+ },
+ {
+  "scenario": "congested",
+  "seed": 7,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.41622310968155535,
+  "rounds": 77,
+  "subsidy": -0.08883335358449607
+ },
+ {
+  "scenario": "congested",
+  "seed": 7,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.4218248397544742,
+  "rounds": 71,
+  "subsidy": -0.9469303668811833
+ },
+ {
+  "scenario": "congested",
+  "seed": 7,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.22356613900310932,
+  "rounds": 85,
+  "subsidy": -0.06950255311370679
+ },
+ {
+  "scenario": "congested",
+  "seed": 7,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.41622310968155535,
+  "rounds": 77,
+  "subsidy": -0.08883335358449607
+ },
+ {
+  "scenario": "congested",
+  "seed": 7,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.37479902270427196,
+  "rounds": 90,
+  "subsidy": -0.14829654250486257
+ },
+ {
+  "scenario": "congested",
+  "seed": 8,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.8001420748216791,
+  "rounds": 155,
+  "subsidy": -0.05737732298852194
+ },
+ {
+  "scenario": "congested",
+  "seed": 8,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.7519026646113374,
+  "rounds": 96,
+  "subsidy": -0.06273920385521592
+ },
+ {
+  "scenario": "congested",
+  "seed": 8,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.7519026646113374,
+  "rounds": 62,
+  "subsidy": -0.3338515057536533
+ },
+ {
+  "scenario": "congested",
+  "seed": 8,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.7519026646113374,
+  "rounds": 98,
+  "subsidy": -0.12336740466964358
+ },
+ {
+  "scenario": "congested",
+  "seed": 8,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.7519026646113374,
+  "rounds": 96,
+  "subsidy": -0.06273920385521592
+ },
+ {
+  "scenario": "congested",
+  "seed": 8,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.7519026646113374,
+  "rounds": 86,
+  "subsidy": -0.31914409965288826
+ },
+ {
+  "scenario": "congested",
+  "seed": 8,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.7519026646113374,
+  "rounds": 118,
+  "subsidy": -0.08829656193516655
+ },
+ {
+  "scenario": "congested",
+  "seed": 8,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.7519026646113374,
+  "rounds": 96,
+  "subsidy": -0.06273920385521592
+ },
+ {
+  "scenario": "congested",
+  "seed": 8,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.5362986118153961,
+  "rounds": 84,
+  "subsidy": -0.4424278834455464
+ },
+ {
+  "scenario": "congested",
+  "seed": 8,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.5362986118153961,
+  "rounds": 86,
+  "subsidy": -0.11130620399293889
+ },
+ {
+  "scenario": "congested",
+  "seed": 8,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.7519026646113374,
+  "rounds": 96,
+  "subsidy": -0.06273920385521592
+ },
+ {
+  "scenario": "congested",
+  "seed": 8,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.7519026646113374,
+  "rounds": 110,
+  "subsidy": -0.09495039327725863
+ },
+ {
+  "scenario": "congested",
+  "seed": 9,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.9039184730273214,
+  "rounds": 141,
+  "subsidy": -0.16867322829317288
+ },
+ {
+  "scenario": "congested",
+  "seed": 9,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.8566795436515235,
+  "rounds": 84,
+  "subsidy": -0.9298252011571932
+ },
+ {
+  "scenario": "congested",
+  "seed": 9,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.7864045794081242,
+  "rounds": 50,
+  "subsidy": -0.136363014654858
+ },
+ {
+  "scenario": "congested",
+  "seed": 9,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.8566795436515235,
+  "rounds": 86,
+  "subsidy": -0.3530545496979016
+ },
+ {
+  "scenario": "congested",
+  "seed": 9,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.8566795436515235,
+  "rounds": 84,
+  "subsidy": -0.9298252011571932
+ },
+ {
+  "scenario": "congested",
+  "seed": 9,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.6739750135229049,
+  "rounds": 74,
+  "subsidy": -3.869367018678517
+ },
+ {
+  "scenario": "congested",
+  "seed": 9,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.7864045794081242,
+  "rounds": 94,
+  "subsidy": -0.1199847872894999
+ },
+ {
+  "scenario": "congested",
+  "seed": 9,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.8566795436515235,
+  "rounds": 84,
+  "subsidy": -0.9298252011571932
+ },
+ {
+  "scenario": "congested",
+  "seed": 9,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.9039184730273214,
+  "rounds": 77,
+  "subsidy": -0.767830255235701
+ },
+ {
+  "scenario": "congested",
+  "seed": 9,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.9039184730273214,
+  "rounds": 77,
+  "subsidy": -0.28057087596785024
+ },
+ {
+  "scenario": "congested",
+  "seed": 9,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.8566795436515235,
+  "rounds": 84,
+  "subsidy": -0.9298252011571932
+ },
+ {
+  "scenario": "congested",
+  "seed": 9,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.7864045794081242,
+  "rounds": 96,
+  "subsidy": -0.4139823417332167
+ },
+ {
+  "scenario": "congested",
+  "seed": 10,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.8203155980733362,
+  "rounds": 124,
+  "subsidy": -0.20818938944483278
+ },
+ {
+  "scenario": "congested",
+  "seed": 10,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.8465693407905452,
+  "rounds": 74,
+  "subsidy": -2.391980869703037
+ },
+ {
+  "scenario": "congested",
+  "seed": 10,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.8465693407905452,
+  "rounds": 41,
+  "subsidy": -0.26287756952617514
+ },
+ {
+  "scenario": "congested",
+  "seed": 10,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.8465693407905452,
+  "rounds": 74,
+  "subsidy": -1.7737407394528653
+ },
+ {
+  "scenario": "congested",
+  "seed": 10,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.8465693407905452,
+  "rounds": 74,
+  "subsidy": -2.391980869703037
+ },
+ {
+  "scenario": "congested",
+  "seed": 10,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.7616782727804393,
+  "rounds": 64,
+  "subsidy": -1.6155502550237735
+ },
+ {
+  "scenario": "congested",
+  "seed": 10,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.7580547123043074,
+  "rounds": 77,
+  "subsidy": -1.452944154428227
+ },
+ {
+  "scenario": "congested",
+  "seed": 10,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.8465693407905452,
+  "rounds": 74,
+  "subsidy": -2.391980869703037
+ },
+ {
+  "scenario": "congested",
+  "seed": 10,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.8203155980733362,
+  "rounds": 66,
+  "subsidy": -0.4136498218400071
+ },
+ {
+  "scenario": "congested",
+  "seed": 10,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.8203155980733362,
+  "rounds": 69,
+  "subsidy": -0.3999436284191482
+ },
+ {
+  "scenario": "congested",
+  "seed": 10,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.8465693407905452,
+  "rounds": 74,
+  "subsidy": -2.391980869703037
+ },
+ {
+  "scenario": "congested",
+  "seed": 10,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.7580547123043074,
+  "rounds": 77,
+  "subsidy": -0.840409774182632
+ },
+ {
+  "scenario": "congested",
+  "seed": 11,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.8747785007460769,
+  "rounds": 188,
+  "subsidy": -0.9451476323250461
+ },
+ {
+  "scenario": "congested",
+  "seed": 11,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.8508810647723637,
+  "rounds": 93,
+  "subsidy": -0.46552508806419013
+ },
+ {
+  "scenario": "congested",
+  "seed": 11,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.8003974914212829,
+  "rounds": 46,
+  "subsidy": -0.5651129113779163
+ },
+ {
+  "scenario": "congested",
+  "seed": 11,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.8508810647723637,
+  "rounds": 94,
+  "subsidy": -0.4455893178691781
+ },
+ {
+  "scenario": "congested",
+  "seed": 11,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.8508810647723637,
+  "rounds": 93,
+  "subsidy": -0.46552508806419013
+ },
+ {
+  "scenario": "congested",
+  "seed": 11,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.7706700080837755,
+  "rounds": 67,
+  "subsidy": -0.7928850810554309
+ },
+ {
+  "scenario": "congested",
+  "seed": 11,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.8003974914212829,
+  "rounds": 85,
+  "subsidy": -0.21732261427685273
+ },
+ {
+  "scenario": "congested",
+  "seed": 11,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.8508810647723637,
+  "rounds": 93,
+  "subsidy": -0.46552508806419013
+ },
+ {
+  "scenario": "congested",
+  "seed": 11,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.8747785007460769,
+  "rounds": 97,
+  "subsidy": -0.8224007647876235
+ },
+ {
+  "scenario": "congested",
+  "seed": 11,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.8747785007460769,
+  "rounds": 110,
+  "subsidy": -1.0932161339952131
+ },
+ {
+  "scenario": "congested",
+  "seed": 11,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.8508810647723637,
+  "rounds": 93,
+  "subsidy": -0.46552508806419013
+ },
+ {
+  "scenario": "congested",
+  "seed": 11,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.8003974914212829,
+  "rounds": 87,
+  "subsidy": -0.6632045306154097
+ },
+ {
+  "scenario": "congested",
+  "seed": 12,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.5778987902178214,
+  "rounds": 157,
+  "subsidy": -0.9232157987723646
+ },
+ {
+  "scenario": "congested",
+  "seed": 12,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.5259784802764708,
+  "rounds": 88,
+  "subsidy": -0.10320336862838353
+ },
+ {
+  "scenario": "congested",
+  "seed": 12,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.5216565393349588,
+  "rounds": 48,
+  "subsidy": -0.25974979573323154
+ },
+ {
+  "scenario": "congested",
+  "seed": 12,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.5259784802764708,
+  "rounds": 88,
+  "subsidy": -0.014485861228248353
+ },
+ {
+  "scenario": "congested",
+  "seed": 12,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.5259784802764708,
+  "rounds": 88,
+  "subsidy": -0.10320336862838353
+ },
+ {
+  "scenario": "congested",
+  "seed": 12,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.5259784802764708,
+  "rounds": 80,
+  "subsidy": -0.09782830303174173
+ },
+ {
+  "scenario": "congested",
+  "seed": 12,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.5216565393349588,
+  "rounds": 94,
+  "subsidy": -0.13963971589391377
+ },
+ {
+  "scenario": "congested",
+  "seed": 12,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.5259784802764708,
+  "rounds": 88,
+  "subsidy": -0.10320336862838353
+ },
+ {
+  "scenario": "congested",
+  "seed": 12,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.628495283882499,
+  "rounds": 82,
+  "subsidy": -1.4333820865376055
+ },
+ {
+  "scenario": "congested",
+  "seed": 12,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.6319939641907248,
+  "rounds": 83,
+  "subsidy": -1.5472039340580643
+ },
+ {
+  "scenario": "congested",
+  "seed": 12,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.5259784802764708,
+  "rounds": 88,
+  "subsidy": -0.10320336862838353
+ },
+ {
+  "scenario": "congested",
+  "seed": 12,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.5216565393349588,
+  "rounds": 94,
+  "subsidy": -0.45350264479797886
+ },
+ {
+  "scenario": "congested",
+  "seed": 13,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.4945169621454687,
+  "rounds": 278,
+  "subsidy": -2.216999654854792
+ },
+ {
+  "scenario": "congested",
+  "seed": 13,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.8351998408823976,
+  "rounds": 148,
+  "subsidy": -0.17527829188926347
+ },
+ {
+  "scenario": "congested",
+  "seed": 13,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.8378353684499978,
+  "rounds": 79,
+  "subsidy": -0.08766265503414417
+ },
+ {
+  "scenario": "congested",
+  "seed": 13,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.8351998408823976,
+  "rounds": 149,
+  "subsidy": -0.2853311825906104
+ },
+ {
+  "scenario": "congested",
+  "seed": 13,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.8351998408823976,
+  "rounds": 148,
+  "subsidy": -0.17527829188926347
+ },
+ {
+  "scenario": "congested",
+  "seed": 13,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.8351998408823976,
+  "rounds": 142,
+  "subsidy": -0.35317225170127386
+ },
+ {
+  "scenario": "congested",
+  "seed": 13,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.8378353684499978,
+  "rounds": 156,
+  "subsidy": -0.5809717795279425
+ },
+ {
+  "scenario": "congested",
+  "seed": 13,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.8351998408823976,
+  "rounds": 148,
+  "subsidy": -0.17527829188926347
+ },
+ {
+  "scenario": "congested",
+  "seed": 13,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.5018135166024444,
+  "rounds": 144,
+  "subsidy": -1.1687583652228462
+ },
+ {
+  "scenario": "congested",
+  "seed": 13,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.5544305124035502,
+  "rounds": 142,
+  "subsidy": -0.060427001120860524
+ },
+ {
+  "scenario": "congested",
+  "seed": 13,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.8351998408823976,
+  "rounds": 148,
+  "subsidy": -0.17527829188926347
+ },
+ {
+  "scenario": "congested",
+  "seed": 13,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.8378353684499978,
+  "rounds": 165,
+  "subsidy": -0.25546859655849374
+ },
+ {
+  "scenario": "congested",
+  "seed": 14,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.7205686662906413,
+  "rounds": 148,
+  "subsidy": -0.07921004595080916
+ },
+ {
+  "scenario": "congested",
+  "seed": 14,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.70769820552096,
+  "rounds": 91,
+  "subsidy": -2.309834182234532
+ },
+ {
+  "scenario": "congested",
+  "seed": 14,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.70769820552096,
+  "rounds": 51,
+  "subsidy": -0.7304600650368087
+ },
+ {
+  "scenario": "congested",
+  "seed": 14,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.70769820552096,
+  "rounds": 91,
+  "subsidy": -1.99362960573173
+ },
+ {
+  "scenario": "congested",
+  "seed": 14,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.70769820552096,
+  "rounds": 91,
+  "subsidy": -2.309834182234532
+ },
+ {
+  "scenario": "congested",
+  "seed": 14,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.7205686662906413,
+  "rounds": 82,
+  "subsidy": -0.74028064232877
+ },
+ {
+  "scenario": "congested",
+  "seed": 14,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.70769820552096,
+  "rounds": 98,
+  "subsidy": -0.3084217171404333
+ },
+ {
+  "scenario": "congested",
+  "seed": 14,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.70769820552096,
+  "rounds": 91,
+  "subsidy": -2.309834182234532
+ },
+ {
+  "scenario": "congested",
+  "seed": 14,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.4292921265934534,
+  "rounds": 87,
+  "subsidy": -0.24013421628793452
+ },
+ {
+  "scenario": "congested",
+  "seed": 14,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.4292921265934534,
+  "rounds": 92,
+  "subsidy": -0.21024733084014535
+ },
+ {
+  "scenario": "congested",
+  "seed": 14,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.70769820552096,
+  "rounds": 91,
+  "subsidy": -2.309834182234532
+ },
+ {
+  "scenario": "congested",
+  "seed": 14,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.70769820552096,
+  "rounds": 99,
+  "subsidy": -0.12114621317137164
+ },
+ {
+  "scenario": "congested",
+  "seed": 15,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.8436800080100156,
+  "rounds": 151,
+  "subsidy": -0.18586808501419227
+ },
+ {
+  "scenario": "congested",
+  "seed": 15,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.7958565052452372,
+  "rounds": 87,
+  "subsidy": -2.2208186282023448
+ },
+ {
+  "scenario": "congested",
+  "seed": 15,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.7882205217887467,
+  "rounds": 47,
+  "subsidy": -3.0781758870610147
+ },
+ {
+  "scenario": "congested",
+  "seed": 15,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.7958565052452372,
+  "rounds": 87,
+  "subsidy": -2.0816563660691827
+ },
+ {
+  "scenario": "congested",
+  "seed": 15,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.7958565052452372,
+  "rounds": 87,
+  "subsidy": -2.2208186282023448
+ },
+ {
+  "scenario": "congested",
+  "seed": 15,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.7958565052452372,
+  "rounds": 79,
+  "subsidy": -2.72999350804308
+ },
+ {
+  "scenario": "congested",
+  "seed": 15,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.7882205217887467,
+  "rounds": 92,
+  "subsidy": -2.217086576035882
+ },
+ {
+  "scenario": "congested",
+  "seed": 15,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.7958565052452372,
+  "rounds": 87,
+  "subsidy": -2.2208186282023448
+ },
+ {
+  "scenario": "congested",
+  "seed": 15,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.6251402794520684,
+  "rounds": 111,
+  "subsidy": -4.1896805358664935
+ },
+ {
+  "scenario": "congested",
+  "seed": 15,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.6251402794520684,
+  "rounds": 112,
+  "subsidy": -1.7928206819480366
+ },
+ {
+  "scenario": "congested",
+  "seed": 15,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.7958565052452372,
+  "rounds": 87,
+  "subsidy": -2.2208186282023448
+ },
+ {
+  "scenario": "congested",
+  "seed": 15,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.7882205217887467,
+  "rounds": 93,
+  "subsidy": -0.6331904884924668
+ },
+ {
+  "scenario": "congested",
+  "seed": 16,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.9530876718752517,
+  "rounds": 218,
+  "subsidy": -0.5023035862252812
+ },
+ {
+  "scenario": "congested",
+  "seed": 16,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.9367144279796742,
+  "rounds": 121,
+  "subsidy": -0.3618559957421752
+ },
+ {
+  "scenario": "congested",
+  "seed": 16,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.9354436219420554,
+  "rounds": 69,
+  "subsidy": -1.1106080777995118
+ },
+ {
+  "scenario": "congested",
+  "seed": 16,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.9354436219420554,
+  "rounds": 122,
+  "subsidy": -2.0556794291662186
+ },
+ {
+  "scenario": "congested",
+  "seed": 16,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.9367144279796742,
+  "rounds": 121,
+  "subsidy": -0.3618559957421752
+ },
+ {
+  "scenario": "congested",
+  "seed": 16,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.857272788619716,
+  "rounds": 114,
+  "subsidy": -3.0604216365203953
+ },
+ {
+  "scenario": "congested",
+  "seed": 16,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.885147854000447,
+  "rounds": 133,
+  "subsidy": -0.4672267849593936
+ },
+ {
+  "scenario": "congested",
+  "seed": 16,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.9367144279796742,
+  "rounds": 121,
+  "subsidy": -0.3618559957421752
+ },
+ {
+  "scenario": "congested",
+  "seed": 16,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.9530876718752517,
+  "rounds": 112,
+  "subsidy": -0.31603625578425465
+ },
+ {
+  "scenario": "congested",
+  "seed": 16,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.9530539277147889,
+  "rounds": 114,
+  "subsidy": -0.7933354594432984
+ },
+ {
+  "scenario": "congested",
+  "seed": 16,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.9367144279796742,
+  "rounds": 121,
+  "subsidy": -0.3618559957421752
+ },
+ {
+  "scenario": "congested",
+  "seed": 16,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.885147854000447,
+  "rounds": 134,
+  "subsidy": -0.8812833407935301
+ },
+ {
+  "scenario": "congested",
+  "seed": 17,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.8761194287157382,
+  "rounds": 132,
+  "subsidy": -0.26849532858226155
+ },
+ {
+  "scenario": "congested",
+  "seed": 17,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.858953607461063,
+  "rounds": 81,
+  "subsidy": -0.4031370305898747
+ },
+ {
+  "scenario": "congested",
+  "seed": 17,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.651877989127761,
+  "rounds": 50,
+  "subsidy": -0.017730468333081006
+ },
+ {
+  "scenario": "congested",
+  "seed": 17,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.858953607461063,
+  "rounds": 82,
+  "subsidy": -0.3663838096569947
+ },
+ {
+  "scenario": "congested",
+  "seed": 17,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.858953607461063,
+  "rounds": 81,
+  "subsidy": -0.4031370305898747
+ },
+ {
+  "scenario": "congested",
+  "seed": 17,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.6641806673490823,
+  "rounds": 72,
+  "subsidy": -0.40494951663936263
+ },
+ {
+  "scenario": "congested",
+  "seed": 17,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.651877989127761,
+  "rounds": 96,
+  "subsidy": -0.223881225914635
+ },
+ {
+  "scenario": "congested",
+  "seed": 17,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.858953607461063,
+  "rounds": 81,
+  "subsidy": -0.4031370305898747
+ },
+ {
+  "scenario": "congested",
+  "seed": 17,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.8743252474380875,
+  "rounds": 71,
+  "subsidy": -0.2793787799230074
+ },
+ {
+  "scenario": "congested",
+  "seed": 17,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.6112145628504322,
+  "rounds": 72,
+  "subsidy": -0.3982962344870167
+ },
+ {
+  "scenario": "congested",
+  "seed": 17,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.858953607461063,
+  "rounds": 81,
+  "subsidy": -0.4031370305898747
+ },
+ {
+  "scenario": "congested",
+  "seed": 17,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.651877989127761,
+  "rounds": 97,
+  "subsidy": -0.34814134625752047
+ },
+ {
+  "scenario": "congested",
+  "seed": 18,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.7151940724819491,
+  "rounds": 124,
+  "subsidy": -0.06012191470153283
+ },
+ {
+  "scenario": "congested",
+  "seed": 18,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.6696568763759058,
+  "rounds": 74,
+  "subsidy": -1.2008075728616348
+ },
+ {
+  "scenario": "congested",
+  "seed": 18,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.6696568763759058,
+  "rounds": 43,
+  "subsidy": -0.4961283201383466
+ },
+ {
+  "scenario": "congested",
+  "seed": 18,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.6696568763759058,
+  "rounds": 74,
+  "subsidy": -1.0193208944990246
+ },
+ {
+  "scenario": "congested",
+  "seed": 18,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.6696568763759058,
+  "rounds": 74,
+  "subsidy": -1.2008075728616348
+ },
+ {
+  "scenario": "congested",
+  "seed": 18,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.6375146003114416,
+  "rounds": 67,
+  "subsidy": -0.5881364898753105
+ },
+ {
+  "scenario": "congested",
+  "seed": 18,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.6696568763759058,
+  "rounds": 83,
+  "subsidy": -0.29475540343068474
+ },
+ {
+  "scenario": "congested",
+  "seed": 18,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.6696568763759058,
+  "rounds": 74,
+  "subsidy": -1.2008075728616348
+ },
+ {
+  "scenario": "congested",
+  "seed": 18,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.7151940724819491,
+  "rounds": 68,
+  "subsidy": -0.4863019268779425
+ },
+ {
+  "scenario": "congested",
+  "seed": 18,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.7137010387393503,
+  "rounds": 71,
+  "subsidy": -1.6123046373088599
+ },
+ {
+  "scenario": "congested",
+  "seed": 18,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.6696568763759058,
+  "rounds": 74,
+  "subsidy": -1.2008075728616348
+ },
+ {
+  "scenario": "congested",
+  "seed": 18,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.6759176343516049,
+  "rounds": 85,
+  "subsidy": -0.494264543986084
+ },
+ {
+  "scenario": "congested",
+  "seed": 19,
+  "param": "dp",
+  "value": 0.015,
+  "eff": 0.8553544408416623,
+  "rounds": 139,
+  "subsidy": -0.32781683432475717
+ },
+ {
+  "scenario": "congested",
+  "seed": 19,
+  "param": "dp",
+  "value": 0.03,
+  "eff": 0.8358131825368983,
+  "rounds": 83,
+  "subsidy": -3.605099454218795
+ },
+ {
+  "scenario": "congested",
+  "seed": 19,
+  "param": "dp",
+  "value": 0.06,
+  "eff": 0.8358131825368983,
+  "rounds": 46,
+  "subsidy": -0.7881328466780744
+ },
+ {
+  "scenario": "congested",
+  "seed": 19,
+  "param": "p_mult",
+  "value": 1.0,
+  "eff": 0.8358131825368983,
+  "rounds": 83,
+  "subsidy": -3.58743383569157
+ },
+ {
+  "scenario": "congested",
+  "seed": 19,
+  "param": "p_mult",
+  "value": 1.02,
+  "eff": 0.8358131825368983,
+  "rounds": 83,
+  "subsidy": -3.605099454218795
+ },
+ {
+  "scenario": "congested",
+  "seed": 19,
+  "param": "p_mult",
+  "value": 1.05,
+  "eff": 0.8365571157904295,
+  "rounds": 75,
+  "subsidy": -0.20886334872346168
+ },
+ {
+  "scenario": "congested",
+  "seed": 19,
+  "param": "dq",
+  "value": 0.005,
+  "eff": 0.8358131825368983,
+  "rounds": 90,
+  "subsidy": -0.5092105606953368
+ },
+ {
+  "scenario": "congested",
+  "seed": 19,
+  "param": "dq",
+  "value": 0.01,
+  "eff": 0.8358131825368983,
+  "rounds": 83,
+  "subsidy": -3.605099454218795
+ },
+ {
+  "scenario": "congested",
+  "seed": 19,
+  "param": "dq",
+  "value": 0.02,
+  "eff": 0.8553544408416623,
+  "rounds": 72,
+  "subsidy": -0.3928525844590851
+ },
+ {
+  "scenario": "congested",
+  "seed": 19,
+  "param": "q0_z",
+  "value": 1.645,
+  "eff": 0.8455422929337661,
+  "rounds": 76,
+  "subsidy": -0.3818948835389193
+ },
+ {
+  "scenario": "congested",
+  "seed": 19,
+  "param": "q0_z",
+  "value": 2.326,
+  "eff": 0.8358131825368983,
+  "rounds": 83,
+  "subsidy": -3.605099454218795
+ },
+ {
+  "scenario": "congested",
+  "seed": 19,
+  "param": "q0_z",
+  "value": 3.09,
+  "eff": 0.8358131825368983,
+  "rounds": 90,
+  "subsidy": -0.7121886664447246
+ }
+]

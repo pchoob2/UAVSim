@@ -1,0 +1,802 @@
+[
+ {
+  "scenario": "moderate",
+  "seed": 0,
+  "guard": 0,
+  "W_star": 17.258532201039735,
+  "sub_rel": 4.476887059850057,
+  "served": 8,
+  "clock0_eff": 0.8241857651125962,
+  "n_plans": 368
+ },
+ {
+  "scenario": "moderate",
+  "seed": 0,
+  "guard": 1,
+  "W_star": 17.258532201039735,
+  "sub_rel": 4.491903708041155,
+  "served": 8,
+  "clock0_eff": 0.8241857651125962,
+  "n_plans": 368
+ },
+ {
+  "scenario": "moderate",
+  "seed": 1,
+  "guard": 0,
+  "W_star": 11.578042240952032,
+  "sub_rel": 5.494903323064075,
+  "served": 8,
+  "clock0_eff": 0.32220511145575426,
+  "n_plans": 413
+ },
+ {
+  "scenario": "moderate",
+  "seed": 1,
+  "guard": 1,
+  "W_star": 11.578042240952032,
+  "sub_rel": 5.494903323064075,
+  "served": 8,
+  "clock0_eff": 0.32220511145575426,
+  "n_plans": 413
+ },
+ {
+  "scenario": "moderate",
+  "seed": 2,
+  "guard": 0,
+  "W_star": 37.150066694343714,
+  "sub_rel": 4.171668088812857,
+  "served": 11,
+  "clock0_eff": 0.7597521286431954,
+  "n_plans": 389
+ },
+ {
+  "scenario": "moderate",
+  "seed": 2,
+  "guard": 1,
+  "W_star": 32.257512143439484,
+  "sub_rel": 3.4458584407758295,
+  "served": 9,
+  "clock0_eff": 0.5715879205290288,
+  "n_plans": 389
+ },
+ {
+  "scenario": "moderate",
+  "seed": 3,
+  "guard": 0,
+  "W_star": 20.24252472672604,
+  "sub_rel": 3.611174105069292,
+  "served": 10,
+  "clock0_eff": 0.22741465585381077,
+  "n_plans": 400
+ },
+ {
+  "scenario": "moderate",
+  "seed": 3,
+  "guard": 1,
+  "W_star": 18.481571368038676,
+  "sub_rel": 3.1952470040148904,
+  "served": 8,
+  "clock0_eff": 0.027400029377316854,
+  "n_plans": 400
+ },
+ {
+  "scenario": "moderate",
+  "seed": 4,
+  "guard": 0,
+  "W_star": 16.59689472176766,
+  "sub_rel": 2.990697458034026,
+  "served": 5,
+  "clock0_eff": 0.0,
+  "n_plans": 377
+ },
+ {
+  "scenario": "moderate",
+  "seed": 4,
+  "guard": 1,
+  "W_star": 16.532665883006885,
+  "sub_rel": 4.988555030522084,
+  "served": 5,
+  "clock0_eff": 0.0,
+  "n_plans": 377
+ },
+ {
+  "scenario": "moderate",
+  "seed": 5,
+  "guard": 0,
+  "W_star": 24.137725985534267,
+  "sub_rel": 6.336510009737383,
+  "served": 8,
+  "clock0_eff": 0.7697319066336736,
+  "n_plans": 419
+ },
+ {
+  "scenario": "moderate",
+  "seed": 5,
+  "guard": 1,
+  "W_star": 22.67429272691137,
+  "sub_rel": 6.207874184267262,
+  "served": 5,
+  "clock0_eff": 0.8194115718809157,
+  "n_plans": 419
+ },
+ {
+  "scenario": "moderate",
+  "seed": 6,
+  "guard": 0,
+  "W_star": 19.810990004099377,
+  "sub_rel": 3.9559958541849745,
+  "served": 9,
+  "clock0_eff": 0.24769788734997553,
+  "n_plans": 378
+ },
+ {
+  "scenario": "moderate",
+  "seed": 6,
+  "guard": 1,
+  "W_star": 19.55159033424756,
+  "sub_rel": 3.896558827577128,
+  "served": 8,
+  "clock0_eff": 0.2509842057058296,
+  "n_plans": 378
+ },
+ {
+  "scenario": "moderate",
+  "seed": 7,
+  "guard": 0,
+  "W_star": 14.396119419903162,
+  "sub_rel": 3.2435841318207035,
+  "served": 8,
+  "clock0_eff": 0.4217307046420705,
+  "n_plans": 347
+ },
+ {
+  "scenario": "moderate",
+  "seed": 7,
+  "guard": 1,
+  "W_star": 13.955133711469031,
+  "sub_rel": 3.2374646564512406,
+  "served": 7,
+  "clock0_eff": 0.4626115810816577,
+  "n_plans": 347
+ },
+ {
+  "scenario": "moderate",
+  "seed": 8,
+  "guard": 0,
+  "W_star": 13.262904149413227,
+  "sub_rel": 3.9010253225694957,
+  "served": 8,
+  "clock0_eff": 0.0,
+  "n_plans": 374
+ },
+ {
+  "scenario": "moderate",
+  "seed": 8,
+  "guard": 1,
+  "W_star": 13.197497454507182,
+  "sub_rel": 3.9336396903952324,
+  "served": 7,
+  "clock0_eff": 0.17707007351717544,
+  "n_plans": 374
+ },
+ {
+  "scenario": "moderate",
+  "seed": 9,
+  "guard": 0,
+  "W_star": 19.871037376204217,
+  "sub_rel": 5.057793664475038,
+  "served": 7,
+  "clock0_eff": 0.8208084786021452,
+  "n_plans": 435
+ },
+ {
+  "scenario": "moderate",
+  "seed": 9,
+  "guard": 1,
+  "W_star": 19.29740355808844,
+  "sub_rel": 5.083195196433869,
+  "served": 6,
+  "clock0_eff": 0.8267382737660068,
+  "n_plans": 435
+ },
+ {
+  "scenario": "moderate",
+  "seed": 10,
+  "guard": 0,
+  "W_star": 33.3391405047067,
+  "sub_rel": 3.3486592336261594,
+  "served": 9,
+  "clock0_eff": 0.7804656451733465,
+  "n_plans": 415
+ },
+ {
+  "scenario": "moderate",
+  "seed": 10,
+  "guard": 1,
+  "W_star": 31.26830838625335,
+  "sub_rel": 3.282073286671485,
+  "served": 7,
+  "clock0_eff": 0.9049057368911756,
+  "n_plans": 415
+ },
+ {
+  "scenario": "moderate",
+  "seed": 11,
+  "guard": 0,
+  "W_star": 22.079184452456964,
+  "sub_rel": 5.824207425588914,
+  "served": 8,
+  "clock0_eff": 0.3734368740723841,
+  "n_plans": 416
+ },
+ {
+  "scenario": "moderate",
+  "seed": 11,
+  "guard": 1,
+  "W_star": 21.408117404438933,
+  "sub_rel": 5.662214708027225,
+  "served": 7,
+  "clock0_eff": 0.35523416548145226,
+  "n_plans": 416
+ },
+ {
+  "scenario": "moderate",
+  "seed": 12,
+  "guard": 0,
+  "W_star": 12.75589134249445,
+  "sub_rel": 3.0273815833973527,
+  "served": 11,
+  "clock0_eff": 0.7812312258191204,
+  "n_plans": 366
+ },
+ {
+  "scenario": "moderate",
+  "seed": 12,
+  "guard": 1,
+  "W_star": 11.724973798438551,
+  "sub_rel": 2.7000248992325497,
+  "served": 9,
+  "clock0_eff": 0.4789055328456936,
+  "n_plans": 366
+ },
+ {
+  "scenario": "moderate",
+  "seed": 13,
+  "guard": 0,
+  "W_star": 22.64774448603393,
+  "sub_rel": 3.94333512713162,
+  "served": 8,
+  "clock0_eff": 0.527938070260943,
+  "n_plans": 388
+ },
+ {
+  "scenario": "moderate",
+  "seed": 13,
+  "guard": 1,
+  "W_star": 22.003098922456157,
+  "sub_rel": 3.9138522027604337,
+  "served": 7,
+  "clock0_eff": 0.8669672796051832,
+  "n_plans": 388
+ },
+ {
+  "scenario": "moderate",
+  "seed": 14,
+  "guard": 0,
+  "W_star": 17.41011149402877,
+  "sub_rel": 3.1076496407557115,
+  "served": 10,
+  "clock0_eff": 0.5572147156731394,
+  "n_plans": 421
+ },
+ {
+  "scenario": "moderate",
+  "seed": 14,
+  "guard": 1,
+  "W_star": 13.885603733800375,
+  "sub_rel": 1.9837697214314165,
+  "served": 8,
+  "clock0_eff": 0.2851590490383189,
+  "n_plans": 421
+ },
+ {
+  "scenario": "moderate",
+  "seed": 15,
+  "guard": 0,
+  "W_star": 32.03105528517925,
+  "sub_rel": 2.771400228168157,
+  "served": 14,
+  "clock0_eff": 0.5705071429746154,
+  "n_plans": 364
+ },
+ {
+  "scenario": "moderate",
+  "seed": 15,
+  "guard": 1,
+  "W_star": 25.24932308527488,
+  "sub_rel": 1.6343979821914714,
+  "served": 12,
+  "clock0_eff": 0.5315266243853153,
+  "n_plans": 364
+ },
+ {
+  "scenario": "moderate",
+  "seed": 16,
+  "guard": 0,
+  "W_star": 50.50750873752095,
+  "sub_rel": 4.862991568302508,
+  "served": 12,
+  "clock0_eff": 0.7788838004422927,
+  "n_plans": 401
+ },
+ {
+  "scenario": "moderate",
+  "seed": 16,
+  "guard": 1,
+  "W_star": 41.820117763621795,
+  "sub_rel": 3.953312839896895,
+  "served": 8,
+  "clock0_eff": 0.9313770487136107,
+  "n_plans": 401
+ },
+ {
+  "scenario": "moderate",
+  "seed": 17,
+  "guard": 0,
+  "W_star": 18.562243648673892,
+  "sub_rel": 6.46592635338119,
+  "served": 9,
+  "clock0_eff": 0.1838501150662158,
+  "n_plans": 341
+ },
+ {
+  "scenario": "moderate",
+  "seed": 17,
+  "guard": 1,
+  "W_star": 18.06521380992836,
+  "sub_rel": 6.981010451332511,
+  "served": 9,
+  "clock0_eff": 0.10445845804212958,
+  "n_plans": 341
+ },
+ {
+  "scenario": "moderate",
+  "seed": 18,
+  "guard": 0,
+  "W_star": 31.208664160447928,
+  "sub_rel": 5.490602585811312,
+  "served": 8,
+  "clock0_eff": 0.49714446859021255,
+  "n_plans": 403
+ },
+ {
+  "scenario": "moderate",
+  "seed": 18,
+  "guard": 1,
+  "W_star": 29.976345569762113,
+  "sub_rel": 5.537001019169133,
+  "served": 7,
+  "clock0_eff": 0.48351276628314543,
+  "n_plans": 403
+ },
+ {
+  "scenario": "moderate",
+  "seed": 19,
+  "guard": 0,
+  "W_star": 32.40921687725761,
+  "sub_rel": 3.1012214786796397,
+  "served": 10,
+  "clock0_eff": 0.9208926790055685,
+  "n_plans": 370
+ },
+ {
+  "scenario": "moderate",
+  "seed": 19,
+  "guard": 1,
+  "W_star": 29.924030235602377,
+  "sub_rel": 2.9492674062378015,
+  "served": 8,
+  "clock0_eff": 0.9375949481921969,
+  "n_plans": 370
+ },
+ {
+  "scenario": "congested",
+  "seed": 0,
+  "guard": 0,
+  "W_star": 60.213970026600954,
+  "sub_rel": 5.1755494666867685,
+  "served": 20,
+  "clock0_eff": 0.3561303689165178,
+  "n_plans": 429
+ },
+ {
+  "scenario": "congested",
+  "seed": 0,
+  "guard": 1,
+  "W_star": 55.88599370835672,
+  "sub_rel": 5.224570651771556,
+  "served": 18,
+  "clock0_eff": 0.38371015591863733,
+  "n_plans": 429
+ },
+ {
+  "scenario": "congested",
+  "seed": 1,
+  "guard": 0,
+  "W_star": 44.03483934960013,
+  "sub_rel": 5.814320055301525,
+  "served": 17,
+  "clock0_eff": 0.5217780983581757,
+  "n_plans": 447
+ },
+ {
+  "scenario": "congested",
+  "seed": 1,
+  "guard": 1,
+  "W_star": 39.534318605645666,
+  "sub_rel": 5.593050892404266,
+  "served": 13,
+  "clock0_eff": 0.5811764448638047,
+  "n_plans": 447
+ },
+ {
+  "scenario": "congested",
+  "seed": 2,
+  "guard": 0,
+  "W_star": 96.16699844560625,
+  "sub_rel": 4.030696166475781,
+  "served": 20,
+  "clock0_eff": 0.8661397487062575,
+  "n_plans": 452
+ },
+ {
+  "scenario": "congested",
+  "seed": 2,
+  "guard": 1,
+  "W_star": 71.85107657990528,
+  "sub_rel": 2.903568590016036,
+  "served": 11,
+  "clock0_eff": 0.8481227872870678,
+  "n_plans": 452
+ },
+ {
+  "scenario": "congested",
+  "seed": 3,
+  "guard": 0,
+  "W_star": 63.47200672224189,
+  "sub_rel": 4.2983343798470095,
+  "served": 17,
+  "clock0_eff": 0.264271011808566,
+  "n_plans": 456
+ },
+ {
+  "scenario": "congested",
+  "seed": 3,
+  "guard": 1,
+  "W_star": 56.39089122603984,
+  "sub_rel": 4.15983920033468,
+  "served": 12,
+  "clock0_eff": 0.7868048531614039,
+  "n_plans": 456
+ },
+ {
+  "scenario": "congested",
+  "seed": 4,
+  "guard": 0,
+  "W_star": 53.29059055784713,
+  "sub_rel": 3.6865714319685425,
+  "served": 11,
+  "clock0_eff": 0.7705164782540704,
+  "n_plans": 427
+ },
+ {
+  "scenario": "congested",
+  "seed": 4,
+  "guard": 1,
+  "W_star": 46.69513562409702,
+  "sub_rel": 4.466216895386482,
+  "served": 7,
+  "clock0_eff": 0.7569759534185564,
+  "n_plans": 427
+ },
+ {
+  "scenario": "congested",
+  "seed": 5,
+  "guard": 0,
+  "W_star": 63.16040073830686,
+  "sub_rel": 6.110753666380822,
+  "served": 16,
+  "clock0_eff": 0.7722230482294392,
+  "n_plans": 455
+ },
+ {
+  "scenario": "congested",
+  "seed": 5,
+  "guard": 1,
+  "W_star": 52.64122709156706,
+  "sub_rel": 5.8890460195063286,
+  "served": 11,
+  "clock0_eff": 0.926534579079781,
+  "n_plans": 455
+ },
+ {
+  "scenario": "congested",
+  "seed": 6,
+  "guard": 0,
+  "W_star": 59.84310187358875,
+  "sub_rel": 3.6907239990525373,
+  "served": 15,
+  "clock0_eff": 0.29037460132690335,
+  "n_plans": 436
+ },
+ {
+  "scenario": "congested",
+  "seed": 6,
+  "guard": 1,
+  "W_star": 51.27221787179799,
+  "sub_rel": 3.029321976320535,
+  "served": 11,
+  "clock0_eff": 0.33891486598372167,
+  "n_plans": 436
+ },
+ {
+  "scenario": "congested",
+  "seed": 7,
+  "guard": 0,
+  "W_star": 43.5581333995719,
+  "sub_rel": 4.655817674682978,
+  "served": 17,
+  "clock0_eff": 0.41622310968155535,
+  "n_plans": 433
+ },
+ {
+  "scenario": "congested",
+  "seed": 7,
+  "guard": 1,
+  "W_star": 36.954527876309236,
+  "sub_rel": 4.238698458040974,
+  "served": 11,
+  "clock0_eff": 0.4417738980085257,
+  "n_plans": 433
+ },
+ {
+  "scenario": "congested",
+  "seed": 8,
+  "guard": 0,
+  "W_star": 42.02760055328372,
+  "sub_rel": 3.354390306848149,
+  "served": 12,
+  "clock0_eff": 0.7519026646113374,
+  "n_plans": 440
+ },
+ {
+  "scenario": "congested",
+  "seed": 8,
+  "guard": 1,
+  "W_star": 38.02691752204628,
+  "sub_rel": 3.076661942349657,
+  "served": 10,
+  "clock0_eff": 0.5611872236791828,
+  "n_plans": 440
+ },
+ {
+  "scenario": "congested",
+  "seed": 9,
+  "guard": 0,
+  "W_star": 58.094195551719295,
+  "sub_rel": 4.039232607800572,
+  "served": 9,
+  "clock0_eff": 0.8566795436515235,
+  "n_plans": 476
+ },
+ {
+  "scenario": "congested",
+  "seed": 9,
+  "guard": 1,
+  "W_star": 53.58433894784054,
+  "sub_rel": 4.376054868232559,
+  "served": 7,
+  "clock0_eff": 0.9287808697704372,
+  "n_plans": 476
+ },
+ {
+  "scenario": "congested",
+  "seed": 10,
+  "guard": 0,
+  "W_star": 80.1513279372954,
+  "sub_rel": 4.47287911080172,
+  "served": 14,
+  "clock0_eff": 0.8465693407905452,
+  "n_plans": 468
+ },
+ {
+  "scenario": "congested",
+  "seed": 10,
+  "guard": 1,
+  "W_star": 70.45669598802037,
+  "sub_rel": 4.0510240640527,
+  "served": 10,
+  "clock0_eff": 0.8943453719317989,
+  "n_plans": 468
+ },
+ {
+  "scenario": "congested",
+  "seed": 11,
+  "guard": 0,
+  "W_star": 76.32513667189338,
+  "sub_rel": 5.874097013624781,
+  "served": 17,
+  "clock0_eff": 0.8508810647723637,
+  "n_plans": 468
+ },
+ {
+  "scenario": "congested",
+  "seed": 11,
+  "guard": 1,
+  "W_star": 59.86098593662873,
+  "sub_rel": 4.4832674839059825,
+  "served": 10,
+  "clock0_eff": 0.8064916807284733,
+  "n_plans": 468
+ },
+ {
+  "scenario": "congested",
+  "seed": 12,
+  "guard": 0,
+  "W_star": 51.77452273546969,
+  "sub_rel": 2.832819735711441,
+  "served": 19,
+  "clock0_eff": 0.5259784802764708,
+  "n_plans": 423
+ },
+ {
+  "scenario": "congested",
+  "seed": 12,
+  "guard": 1,
+  "W_star": 43.35995882164007,
+  "sub_rel": 2.4029254313106505,
+  "served": 14,
+  "clock0_eff": 0.622890775035166,
+  "n_plans": 423
+ },
+ {
+  "scenario": "congested",
+  "seed": 13,
+  "guard": 0,
+  "W_star": 50.652825230500625,
+  "sub_rel": 3.8590354278933288,
+  "served": 8,
+  "clock0_eff": 0.8351998408823976,
+  "n_plans": 426
+ },
+ {
+  "scenario": "congested",
+  "seed": 13,
+  "guard": 1,
+  "W_star": 39.78482059824772,
+  "sub_rel": 3.02034659285918,
+  "served": 6,
+  "clock0_eff": 0.4644982526252955,
+  "n_plans": 426
+ },
+ {
+  "scenario": "congested",
+  "seed": 14,
+  "guard": 0,
+  "W_star": 56.80115133997549,
+  "sub_rel": 2.910380014225679,
+  "served": 15,
+  "clock0_eff": 0.70769820552096,
+  "n_plans": 467
+ },
+ {
+  "scenario": "congested",
+  "seed": 14,
+  "guard": 1,
+  "W_star": 44.68113329228936,
+  "sub_rel": 2.0268443721348905,
+  "served": 11,
+  "clock0_eff": 0.8164163136260648,
+  "n_plans": 467
+ },
+ {
+  "scenario": "congested",
+  "seed": 15,
+  "guard": 0,
+  "W_star": 92.27167749352854,
+  "sub_rel": 4.242215888388972,
+  "served": 21,
+  "clock0_eff": 0.7958565052452372,
+  "n_plans": 442
+ },
+ {
+  "scenario": "congested",
+  "seed": 15,
+  "guard": 1,
+  "W_star": 69.02909332700013,
+  "sub_rel": 3.1585224101360017,
+  "served": 15,
+  "clock0_eff": 0.8828861013683006,
+  "n_plans": 442
+ },
+ {
+  "scenario": "congested",
+  "seed": 16,
+  "guard": 0,
+  "W_star": 126.20342016660074,
+  "sub_rel": 4.318451150429435,
+  "served": 17,
+  "clock0_eff": 0.9367144279796742,
+  "n_plans": 465
+ },
+ {
+  "scenario": "congested",
+  "seed": 16,
+  "guard": 1,
+  "W_star": 107.53074505414263,
+  "sub_rel": 4.0279778654935035,
+  "served": 11,
+  "clock0_eff": 0.656182174407953,
+  "n_plans": 465
+ },
+ {
+  "scenario": "congested",
+  "seed": 17,
+  "guard": 0,
+  "W_star": 61.92335474059145,
+  "sub_rel": 5.988097697347257,
+  "served": 16,
+  "clock0_eff": 0.858953607461063,
+  "n_plans": 421
+ },
+ {
+  "scenario": "congested",
+  "seed": 17,
+  "guard": 1,
+  "W_star": 57.179160745350075,
+  "sub_rel": 5.955022618160985,
+  "served": 12,
+  "clock0_eff": 0.6775391881533188,
+  "n_plans": 421
+ },
+ {
+  "scenario": "congested",
+  "seed": 18,
+  "guard": 0,
+  "W_star": 84.37473190457881,
+  "sub_rel": 5.696600159275994,
+  "served": 12,
+  "clock0_eff": 0.6696568763759058,
+  "n_plans": 446
+ },
+ {
+  "scenario": "congested",
+  "seed": 18,
+  "guard": 1,
+  "W_star": 76.05889510525842,
+  "sub_rel": 5.6047943268480305,
+  "served": 8,
+  "clock0_eff": 0.5780688514096373,
+  "n_plans": 446
+ },
+ {
+  "scenario": "congested",
+  "seed": 19,
+  "guard": 0,
+  "W_star": 79.6313114613522,
+  "sub_rel": 3.8761363353728355,
+  "served": 17,
+  "clock0_eff": 0.8358131825368983,
+  "n_plans": 444
+ },
+ {
+  "scenario": "congested",
+  "seed": 19,
+  "guard": 1,
+  "W_star": 74.86151170917117,
+  "sub_rel": 4.7211387130236,
+  "served": 14,
+  "clock0_eff": 0.8852992414657276,
+  "n_plans": 444
+ }
+]
